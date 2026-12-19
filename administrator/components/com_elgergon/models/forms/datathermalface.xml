@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <fieldset name="measurements" >
+            
+            <field name="dryzone" type="text" label="COM_ELGERGON_THERMAL_DRYZONE" filter="float" />
+            <field name="startdryzone" type="text" label="COM_ELGERGON_THERMAL_START_DRY_ZONE" filter="float" />
+            <field name="runningSupport" type="text" label="COM_ELGERGON_RUNNING_SUPPORT" filter="float" />
+            
+            <field name="frameThick" type="text" label="COM_ELGERGON_THERMAL_SERIES_THICK" filter="float" />
+        </fieldset>
+        <fieldset name="techdata" >
+            <field name="idFrameType"   type="sql" label="COM_ELGERGON_FRAME_TYPE" query="SELECT id as value, frameType as idFrameType FROM #__elg_ergon_frametypes ORDER BY ordering" />
+            <field name="opticalArea" type="radio" dafault="0" label="COM_ELGERGON_OPTICAL_VISUAL" >
+                 <option value="1">JYES</option>
+                 <option value="0">JNO</option>
+            </field>
+            <field name="opticalThermal" type="radio" default="0" label="COM_ELGERGON_OPTICAL_THERMAL" >
+                  <option value="0">JYES</option>
+                 <option value="1">JNO</option>
+            </field>
+            <field name="idFillType" type="sql" label="COM_ELGERGON_DOMA_NEEDS_MARBLE_FILL" query="SELECT id as value, fillType as idFillType FROM haedf_elg_ergon_thfilltypes order by ordering" />
+            <field name="isBalconyWorksNeeded" type="radio" default="0" label="COM_ELGERGON_THERMAL_BALKONY_WORKS" >
+                <option value="1">JYES</option>
+                 <option value="0">JNO</option>
+            </field>
+            <field name="idHighestPlaceWork" type="sql" label="COM_ELGERGON_THERMAL_ARE_MOST_MARBLES" query="SELECT id as value, tfhpOption as idHighestPlaceWork FROM haedf_elg_ergon_tfhpoptions order by ordering" />
+            <field name="isCustomerInformed" type="radio" label="COM_ELGERGON_THERMAL_ISINFORMED" dafault="0" >
+                <option value="1">JYES</option>
+                 <option value="0">JNO</option>
+            </field>
+            <field name="isFaultFramePlaced" type="radio" label="COM_ELGERGON_IS_FAULT_FRAME_PLACED" dafault="0" >
+                <option value="1">JYES</option>
+                 <option value="0">JNO</option>
+            </field>
+            <field name="idSatisfactionRank" type="sql" label="COM_ELGERGON_PLACEMENT_RANK" query="SELECT id as value, satisfactionRank as idSatisfactionRank FROM haedf_elg_ergon_satisfactionranks order by ordering" />
+            <field name="idSidePlasterCondition" type="sql" label="COM_ELGERGON_THERMAL_SIDE_PLASTER" query="SELECT id as value, plasterCondition as idSidePlasterCondition FROM haedf_elg_ergon_plastercondition order by ordering" />
+            <field name="isPlasteForRip" type="text" label="COM_ELGERGON_NEEDS_RIP" />
+             <field name="idPadAbility" type="sql" label="COM_ELGERGON_THERMAL_PAD_ABILITY" query="select id as value, padAbility as idPadAbility from #__elg_ergon_padabilities order by ordering;" />
+            <field name="idVerticalCondition" type="sql" label="COM_ELGERGON_THERMAL_VERTICAL_GOOD" query="SELECT id as value, verticalCondition as idVerticalCondition FROM haedf_elg_ergon_verticalconditions order by ordering" />
+            <field name="isExtraInsulationNeeded" type="text" label="COM_ELGERGON_THERMAL_IS_EXTRA_INSULATION_NEEDED"  />
+            <field name="verticalComments" type="textarea" rows="10" cols="80" label="COM_ELGERGON_TECHNICIAN_COMMENTS" />
+            <field name="needsScaffold" type="radio" label="COM_ELGERGON_THERMAL_NEEDS_SCAFFOLDING" dafault="0" >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="scaffoldMeters" type="text" label="COM_ELGERGON_REPORT_SCAFOLDING_SIZE" filter="FLOAT" />
+            <field name="isCustomerInformed2" type="radio" default="0" label="COM_ELGERGON_THERMAL_CUSTOMER_INFORMED" >
+                 <option value="1">JYES</option>
+                 <option value="0">JNO</option>
+            </field>
+            <field name="isCustomerInformed4" type="radio" default="0" label="COM_ELGERGON_THERMAL_CUSTOMER_INFORMED_FACE" >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="idSlopeDirection" type="sql" query="select id as value, slopeDirection as idSlopeDirection from #__elg_ergon_slopedirections order by ordering"  label="COM_ELGERGON_THERMAL_SLOPE_DIRECTIONS" />
+             <field name="isCustomerInformed3" type="radio" label="COM_ELGERGON_THERMAL_ROLLS_WILL_BE_PLACED" dafault="0" >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+            </field>
+            <field name="idRollPlacementType" type="sql" label="COM_ELGERGON_THERMAL_ROLLS_PLACED_TYPE" query="SELECT id as value, rollPlacementType as idRollPlacementType FROM haedf_elg_ergon_rollplacementtypes order by ordering" />
+
+
+
+            <field name="idFixationMethod" type="sql" label="COM_ELGERGON_THERMAL_FIXATION_METHOD" query="select id as value, fixationMethod as idFixationMethod from #__elg_ergon_fixationmethods order by ordering" />
+
+
+
+
+
+
+
+
+
+
+            <!-- field name="areMostMarbles" type="radio" default="0" label="COM_ELGERGON_THERMAL_ARE_MOST_MARBLES" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field -->
+
+
+
+
+
+
+
+            <field
+                name="idPadRanks"
+                type="SQLCheckboxes"
+                label="COM_ELGERGON_THERMAL_PAD_RANK"
+                query ="select id as value, padRank as idPadRanks from #__elg_ergon_padranks order by ordering"
+                class="multiple-check" >
+            </field>
+            <field
+                name="idBuildingDetails"
+                type="SQLCheckboxes"
+                label="COM_ELGERGON_THERMAL_BUILDING_DETAILS"
+                query ="select id as value, buildingDetail as idBuildingDetails from #__elg_ergon_buildingdetails order by ordering;"
+                class="multiple-check" >
+            </field>
+            <field
+                name="idFaceElements"
+                type="SQLCheckboxes"
+                label="COM_ELGERGON_THERMAL_FACEELEMENTS"
+                query ="select id as value, faceElement as idFaceElements from #__elg_ergon_faceelements order by ordering;"
+                class="multiple-check" >
+            </field>
+             <field
+                name="idScaffoldings"
+                type="SQLCheckboxes"
+                label="COM_ELGERGON_THERMAL_PAD_SCAFFOLDING_PROTECTION"
+                query ="select id as value, scaffolding as idScaffoldings from #__elg_ergon_scaffoldings order by ordering;"
+                class="multiple-check" >
+            </field>
+            
+             
+        </fieldset>
+       
+    </fields>
+</form>

@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+            <field name="id" type="hidden" />
+            
+            
+            <field
+                name="idUser"
+                type="sql"
+                label="COM_ELGERGON_CUSTOMER_USER_APPLY"
+                _description="COM_ELGERGON_CUSTOMER_EDIT_USER_APPLY_DESC"
+                key_field="id"
+                value_field="username"
+                query ="select distinct u.id, u.username from #__users  u inner join #__user_usergroup_map  m on m.user_id = u.id and (group_id = 10 or group_id = 12 or group_id = 17) order by username"
+                tabindex="1"
+                
+            />
+            <field
+                name="idCommunicationTool"
+                type="sql"
+                label="COM_ELGERGON_COMMUNICATION_TOOL"
+                _description="COM_ELGERGON_COMMUNICATION_TOOL_CUSTOMER_EDIT_DESC"
+                key_field="id"
+                value_field="communicationTool"
+                query ="select id, communicationTool from #__elg_ergon_communicationtools order by ordering "
+                required="true"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>              
+             <field
+                name="idInformationTool"
+                type="sql"
+                label="COM_ELGERGON_INFORMATION_TOOL"
+                _description="COM_ELGERGON_INFORMATION_TOOL_CUSTOMER_EDIT_DESC"
+                key_field="id"
+                value_field="informationTool"
+                query ="select id, informationTool from #__elg_ergon_informationtools order by ordering"
+                class="validate[required]"
+                 required="true" 
+               
+            >
+                 <option value="">COM_ELG_SELECT</option>
+             </field>
+            <field
+                name="firstname"
+                label="COM_ELGERGON_FIRST_NAME"
+                class="validate[required]"
+                type="text"
+                required="true"
+               
+            />
+            <field
+                name="surname"
+                label="COM_ELGERGON_SURNAME"
+                type="text"
+                class="validate[required]"
+                required="true"
+               
+            />
+             
+            <field
+                name="idProfession"
+                label="COM_ELGERGON_PROFESSION"
+                type="sql"
+                query="select id as value, profession as idProfession from #__elg_ergon_profession order by ordering, profession"
+                required="true"
+                class="validate[required]"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="telephone"
+                label="COM_ELGERGON_TELEPHONE"
+                _description="COM_ELGERGON_TELEPHONE_CUSTOMER_EDIT_DESC"
+                type="text"
+                class="only-number validate[groupRequired[telephone],maxSize[10],minSize[10]] telephones"
+            />
+            <field
+                name="mobile"
+                label="COM_ELGERGON_MOBILE"
+                _description="COM_ELGERGON_MOBILE_CUSTOMER_EDIT_DESC"
+                type="text"
+                class="only-number validate[groupRequired[telephone],maxSize[10],minSize[10]] telephones"
+                
+            />
+            <field
+                name="email"
+                label="COM_ELGERGON_EMAIL"
+                _description="COM_ELGERGON_EMAIL_CUSTOMER_EDIT_DESC"
+                type="email"
+                
+                
+            />
+            <field
+                name="idCounty"
+                type="sql"
+                label="COM_ELGERGON_CUSTOMER_COUNTY"
+                _description="COM_ELGERGON_COUNTY_CUSTOMER_EDIT_DESC"
+                key_field="id"
+                value_field="county"
+                default="71"
+                query ="select id, county from #__elg_geo_counties order by county "
+               
+                required="true"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idMunicipality"
+                type="hidden"
+                
+            />
+             <field
+                name="idDepartment"
+                label="COM_ELGERGON_DEPARTMENT"
+                class="validate[required]"
+                type="sql"
+                query="select id as value, department as idDepartment from #__elg_geo_departmetns where idMunicipality = 0"
+            />
+            
+            
+            <field
+                name="address"
+                label="COM_ELGERGON_CUSTOMER_ADDRESS"
+                _description="COM_ELGERGON_ADDRESS_CUSTOMER_EDIT_DESC"
+                type="text"
+                class="validate[required]"
+                required="true"
+            />
+            
+            <field
+                name="IDNo"
+                label="COM_ELG_ERGON_IDNO"
+                type="text"
+            />
+             <field
+                name="vatNo"
+                label="COM_ELG_ERGON_TAX_NO"
+                type="text"
+            />
+            <field
+                name="taxOffice"
+                label="COM_ELG_ERGON_TAX_OFFICE"
+                type="text"
+            />
+            <field
+                name="authorityOfID"
+                label="COM_ELG_ERGON_AUTHORITY_OF_ID"
+                type="text"
+            />
+              <field
+                name="discreteTitle"
+                label="COM_ELG_ERGON_DISCRETE_TITLE"
+                type="text"
+            />
+            
+            />
+            <field
+                name="zipCode"
+                label="COM_ELGERGON_ZIP_CODE_AR"
+                type="text"
+            />
+            
+            <field
+                name="fatherName"
+                label="COM_ELG_ERGON_FATHER_NAME"
+                type="text"
+            />
+	</fields>
+</form>

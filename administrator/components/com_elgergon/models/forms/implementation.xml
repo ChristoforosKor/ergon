@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="idImplementation" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field name="isComplete" default="0" type="hidden" />
+        <field
+            name="implementationDate"
+            id="implementationDateInput"
+            label="COM_ELGERGON_DATE"
+            type="text"
+            class="span2 validate[required]"
+            readonly="readonly"
+            
+        />
+        
+         <field
+            name="stateComments"
+            label="COM_ELGERGON_STATE_COMMENTS"
+            type="textarea"
+            rows="10"
+            cols="80"
+            required="true"
+        />
+         
+        
+     </fields>
+</form>

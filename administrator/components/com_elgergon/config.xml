@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<config>
+    <fields name="params" >
+        <fieldset name="basic" label="COM_ELGERGON_CONFIGURATION_BASIC" >
+            <field 
+                name="listLimit" 
+                type="text" 
+                default="50" 
+                label="COM_ELGERGON_LIST_LIMIT" 
+                description="COM_ELGERGON_LIST_DESC" 
+            />
+			<field
+                name="defaultLang"
+                type="language"
+                label="COM_ELGERGΟΝ_PARAMETERS_DEFAULT_LANGUAGE" 
+                description="COM_ELΕRGON_PARAMETERS_DEFAULT_LANGUAGE_DESC"
+                default="el"
+            />
+        </fieldset>
+        <fieldset
+			name="permissions"
+			label="JCONFIG_PERMISSIONS_LABEL"
+			description="JCONFIG_PERMISSIONS_DESC"
+			>
+			<field
+					name="rules"
+					type="rules"
+					label="JCONFIG_PERMISSIONS_LABEL"
+					class="inputbox"
+					validate="rules"
+					filter="rules"
+					component="com_elgergasia"
+					section="component"
+			/>
+        </fieldset>
+    </fields>
+</config>

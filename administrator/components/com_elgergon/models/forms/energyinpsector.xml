@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+         <field
+            name="idRegistry"
+            label="COM_ELG_ID"
+            type="text"
+        />
+        <field
+            name="inspectorName"
+            label="COM_ELGERGON_TITLE_NAME"
+            type="text"
+            required="true"
+
+        />
+        <field
+            name="inspectorAddress"
+            label="COM_ELGERGON_ADDRESS"
+            type="text"
+            required="true"
+        />
+        <field
+            name="inspectorPhone"
+            label="COM_ELGERGON_TELEPHONE"
+            
+            
+        />
+        <field
+            name="inspectorEmail"
+            label="COM_ELG_EMAIL"
+            type="text"
+            
+        />
+        <field
+            name="inspectorBuildings"
+            label="COM_ELGERGON_INSPECTOR_LICENCE_BUILDING"
+            type="text"
+            
+        />
+        <field
+            name="inspectorBoiler"
+            label="COM_ELGERGON_INSPECTOR_LICENCE_BOILER"
+            type="text"            
+        />
+        <field
+            name="inspectorClima"
+            label="COM_ELGERGON_INSPECTOR_LICENCE_CLIMA"
+            type="text"            
+        />
+        <field
+            name="isBasedHere"
+            label="COM_ELGERGON_INSPECTOR_BASED_HERE"
+            type="list"            
+        >
+            <option value="0">JNo</option>
+            <option value="1">JYes</option>
+        </field>
+        <field
+            name="idCounty"
+            label="COM_ELGERGON_COUNTY"
+            type="sql"            
+            query="select id as value, county as idCounty from haedf_elg_geo_counties order by county"
+        />
+            
+        
+    </fields>
+</form>

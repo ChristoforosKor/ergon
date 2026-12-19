@@ -1,0 +1,18 @@
+<!--
+
+ 
+  * Project mate3rial edit form template.
+  * @package e-logism.joomla.ergon.site
+  * @subpackage layouts
+  * @author Christoforos J. Korifidis.
+  * 
+  
+-->
+
+        <tr>
+            <td>[blk1.code]</td>
+            <td class="right">[blk1.material;block=tr]</td>
+            <td>[blk1.materialunit]</td>
+            <!-- td class="right" >[ blk 1 . unitprice]</td -->
+            <td class="right" ><input type="hidden" name="idImplementationMaterial[]" value="[blk1.id]" /><input type="hidden" name="idMaterial[]" value="[blk1.idMaterial]" /><input type="text" name="quantity[]" value="[blk1.quantity]" class="right validate[groupRequired[quantities],custom[number]]" /></td>
+        </tr>

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field
+            name="contractFile"
+            type="File"
+            label="COM_ELGERGON_CONTRACT_FILE"
+        />
+         <field
+            name="warrantyFile"
+            type="File"
+            label="COM_ELGERGON_WARRANTY_FILE"
+        />
+       <field
+                name="stateComments"
+                type="textarea"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                rows="10"
+                cols="80"
+        />
+            <!-- field 
+                name="supportDate"
+                type="calendar"
+                label="COM_ELGERGON_CONTRACT_SIGN_DATE"
+                required="true"
+                />
+            <field 
+                name="supportDateFinish"
+                type="calendar"
+                label="COM_ELGERGON_CONTRACT_FINISH_PROJECT_DATE"
+                required="true"
+                />
+            <field 
+                name="supportDateStudy"
+                type="calendar"
+                label="COM_ELGERGON_CONTRACT_STUDY_DATE"
+                required="true"
+            />
+            <field 
+                name="supportYears"
+                type="text"
+                label="COM_ELGERGON_CONTRACT_SUPPORT_YEARS"
+                required="true"
+                />
+            <field 
+                name="supportAmount"
+                type="text"
+                label="COM_ELGERGON_CONTRACT_SUPPORT_AMOUNT"
+                required="true"
+                />
+            <field 
+                name="cardNo"
+                type="text"
+                label="COM_ELGERGON_CONTRACT_CARD_NUMBER"
+                required="true"
+                />
+             <field 
+                name="projectm2"
+                type="text"
+                label="COM_ELGERGON_CONTRACT_POJECT_M2"
+                required="true"
+                />
+            <field 
+                name="supportWorkDate[]"
+                id="supportWorkDate"
+                type="calendar"
+                required="true"
+                />
+            <field 
+                name="supportWork[]"
+                id="supportWork"
+                type="text"
+                required="true"
+                size="80"
+            / -->
+            
+	</fields>
+</form>

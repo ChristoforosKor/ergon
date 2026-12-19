@@ -1,0 +1,87 @@
+  .no-print {display: none!important;}
+   
+* {
+	background: transparent !important;
+	color: #000 !important; /* Black prints faster: h5bp.com/s */
+	box-shadow: none !important;
+	text-shadow: none !important;
+}
+
+a,
+a:visited {
+	text-decoration: underline;
+}
+
+abbr[title]:after {
+	content: " (" attr(title) ")";
+}
+
+/*
+ * Don't show links for images, or javascript/internal links
+ */
+
+a[href^="javascript:"]:after,
+a[href^="#"]:after {
+	content: "";
+}
+
+body { font-family: Arial, sans-serif; font-size: 12pt; }
+
+pre,
+blockquote {
+	border: 1px solid #999;
+	page-break-inside: avoid;
+}
+
+thead {
+	display: table-header-group; /* h5bp.com/t */
+}
+
+tr,
+img {
+	page-break-inside: avoid;
+}
+
+img {
+	max-width: 100% !important;
+}
+
+p,
+h2,
+h3 {
+	orphans: 3;
+	widows: 3;
+}
+
+h2,
+h3 {
+	page-break-after: avoid;
+}
+
+
+.container,
+.navbar-static-top .container,
+.navbar-fixed-top .container,
+.navbar-fixed-bottom .container { width: 100%; }
+
+.formelm { margin-bottom: 1em; }
+
+.row { margin-left: 0; }
+
+.span9d6 { margin-left: 0; width: 100%; }
+
+footer { margin-top: 2em; }
+
+header .span8,
+#content_right, #content_left { display: none; }
+
+#content_main { float: none; width: 100%; }
+.elg table.projects td{font-size:8pt}
+
+.elg table.salaries td,
+.elg table.salaries th { font-size: 8pt; }
+
+table.list td { font-size: 8pt; }
+
+.elg .xx-large-labels span.elg-label { margin-right: 2pt; width: auto; }
+

@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="isNotSuccess" type="hidden" default="1" />
+        <field name="idProposal"   type="hidden" />
+        
+        
+        <field
+            name="competitor"
+            label="COM_ELGERGON_COMPETITOR"
+            type="text"
+        />
+        
+         <field
+            name="initCost"
+            label="COM_ELG_ERGON_PROJECT_VALUE"
+            type="text"
+            required="true"
+            deafult=""
+            class="right"
+        />
+        
+        <field
+            name="cost"
+            label="COM_ELG_ERGON_FINAL_VALUE"
+            type="text"
+            required="true"
+            deafult=""
+            class="right"
+            readonly="true"
+        />
+        
+        <field
+            name="costvat"
+            label="COM_ELGERGON_PROJECT_VALUE_VAT"
+            type="text"
+            required="true"
+            default=""
+            class="right"
+        />
+        
+        <field
+            name="insuranceCost"
+            label="COM_ELGERGON_JOB_DEAL_INSURANCE_COST"
+            type="text"
+            required="true"
+            default=""
+            class="right"
+        />
+        
+        <field
+            name="kefkod"
+            label="COM_ELGERGON_KEFALAIO_KODIKOS"
+            type="text"
+            required="true"
+            default=""
+            class="right"
+        />
+        
+         <field
+            name="commission"
+            label="COM_ELGERGON_COMMISSION"
+            type="text"
+            required="true"
+            default=""
+            class="right"
+        />
+         
+        <field
+            name="stateComments"
+            label="COM_ELGERGON_STATE_COMMENTS"
+            type="textarea"
+            rows="10"
+            cols="80"
+            required="true"
+           
+        />
+   
+    <field
+        name="stateDate"
+        label="COM_ELGERGON_DATE"
+        type="text"
+        required="true" 
+        
+        />
+       
+    <field
+        name="extraFee"
+        label="COM_ELG_ERGON_EXTRA_FEES"
+        type="text"
+        class="right"
+        default="0"
+    />
+    
+    <field
+        name="isExtraFeeSplitable"
+        label="COM_ELG_ERGON_EXTRA_FEE_SPLITABLE"
+        type="checkbox"
+        filter="float"
+      
+        default="1"
+    />
+      
+    <field
+        name="percentSalary"
+        label="COM_ELG_ERGON_PERCENT_SALESMAN"
+        type="text"
+        filter="float"
+        class="right"
+        default="0"
+        placeholder="%"
+    /> 
+    
+     <field
+        name="discount"
+        label="COM_ELG_ERGON_PERCENT_DISCOUNT"
+        type="text"
+        filter="float"
+        class="right"
+        default="0"
+        
+    /> 
+    </fields>
+</form>

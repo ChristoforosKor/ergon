@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field
+            name="proposalFile"
+            type="File"
+            label="COM_ELGERGON_PROPOSAL_FILE"
+        />
+            <field
+                name="proposalSheet"
+                type="File"
+                label="COM_ELGERGON_PROPOSAL_SHEET"
+               
+            />
+            <field
+                name="proposalTitle"
+                type="text"
+                label="COM_ELGERGON_PROPOSAL_TITLE"
+                required="true"
+            />
+            <field
+                name="idProposalRank"
+                type="sql"
+                query="select id as value, proposalrank as idProposalRank  from #__elg_ergon_proposalrank"
+                label="COM_ELGERGON_PROPOSAL_RANK"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="comments"
+                type="textarea"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                rows="10"
+                cols="80"
+            />
+            
+            <field
+                name="idProposalType"
+                type="hidden"
+                label="COM_ELG_ERGON_FILE_TYPE"
+            />
+	</fields>
+</form>

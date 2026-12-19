@@ -1,0 +1,43 @@
+<div >
+    <div>Αγαπητέ/ή [fullname], </div>
+    <div>
+        <p>στην παρακάτω λίστα βλέπετε τα έργα τα οποία βρίσκοντια σε εκκρεμότητα - εξέλιξη αυτή τη στιγμή.</p>
+        <br />
+        <table style="border-collapse:collapse;font-size: 14px" border="0" border="0" >
+            <tr>
+                <th style="text-algn:left" >Ημερομηνία</th>
+                <th style="text-algn:left" >Καθυστέρηση</th>
+                <th style="text-algn:left" >Έργο</th>
+                <th style="text-algn:left" >Πελάτης</th>
+                <th style="text-algn:left" >Επικοινωνία</th> 
+                <th style="text-algn:left" >Κατάσταση</th>
+                
+            </tr>
+            <tr>
+                <td style="padding:1em; vertical-align: text-top">[b.stateDate;block=tr+tr;frm=dd/mm/yyyy]</td>
+                <td style="text-align: center;padding:1em; vertical-align: text-top">[b.delay]</td>
+                <td style="padding:1em; vertical-align: text-top" ><a href="http://ergon.krimatoglou.e-logism.gr/index.php?option=com_elgergon&view=project&id=[b.idProject]&Itemid=113#projectSteps">[b.projectType] ([b.idProject])</a></td>
+                <td style="padding:1em; vertical-align: text-top"  >[b.customername]</td>
+                <td style="padding:1em; vertical-align: text-top"  >[b.telephone] [b.mobile] [b.customeremail]</td>
+                <td style="padding:1em; vertical-align: text-top"  >[b.projectStep] <br /> <span style="color:red">[b.stepState]</span><br /><span style="color:#f4A460" >[b.financialProgram] [b.financialProgramState]</span></td>                
+            </tr>
+            
+            <tr >
+                <td colspan="6">
+                    <span style="border-bottom: thin double black" >Παρατηρήσεις</span><br />
+                    [b.extraComments]
+                    [b.stateComments]
+                    <br /><br />
+                 <a href="http://ergon.krimatoglou.e-logism.gr/index.php?option=com_elgergon&view=history&id=[b.idProject]&Itemid=113">Ιστορικό</a>
+                </td>
+            </tr>
+        </table>
+         <br />
+       <p>
+           Θα χρειαστείτε τον κωδικό σας και το όνομα χρήστη που σας έχει δοθεί για την πρόσβαση στους παραπάνω συνδέσμους.
+       </p>
+       <p>
+           <span style="font-size: smaller">Μην απαντάτε στον αποστολέα του μυνήματος. Το παραπάνω μύνημα είνια μια αυτοματοποιημένη ειδοποίηση της εφαρμογής "Έργον Κριμάτογλου"</span>
+       </p>
+    </div>
+</div>

@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+<!--        <fieldset name="measurements" >
+            <field name="hypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" rows="10" cols="40"  required="true" />
+            <field name="dryHeight"  type="textarea" label="COM_ELGERGON_DRY_HEIGHT" class="right" rows="10" cols="40"   required="true"  />
+            <field name="area"  type="textarea" label="COM_ELGERGON_DOMA_AREA" class="right" rows="10" cols="40"  required="true"  />
+            <field name="perimeter"  type="textarea" label="COM_ELGERGON_DOMA_PERIMTRIC" class="right" rows="10" cols="40"  required="true"  />
+        </fieldset>-->
+        <fieldset name="techdata" >
+
+            <field name="opticalArea"  type="radio" label="COM_ELGERGON_OPTICAL_VISUAL"  default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="opticalThermal"  type="radio" label="COM_ELGERGON_OPTICAL_THERMAL"   default="0"  >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="hasPlacesMoistMeter"  type="radio"  label="COM_ELGERGON_PLACED_MOIST_METER"   default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isAlreadyThermal"  type="radio"  value="1" label="COM_ELGERGON_ALREADY_THERMAL" default="0" >
+                 <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+            <field name="isAlreadyDry"  type="radio"  label="COM_ELGERGON_ALREADY_DRY"   default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+             </field>
+             <field name="needsAlreadyRip"  type="radio" label="COM_ELGERGON_ALREADY_RIP"   default="0" >
+                 <option value="0">JNO</option>
+                <option value="1">JYES</option>
+             </field>
+             <field name="needsMechanicSupport"  type="radio"  default="0" label="COM_ELGERGON_DOMA_NEEDA_MECHANICAL_SUPPORT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+             </field>
+            <field name="mechanicSupportSize"  type="text" label="COM_ELGERGON_DOMA_MECHANIC_SUPPORT_LABEL" />
+            <field name="areEnoughSlopes"  type="radio" label="COM_ELGERGON_DOMA_ENOUGH_SLOPE"   default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isMoisture"  type="radio"  label="COM_ELGERGON_DOMA_IS_MOISTURE"   default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="areGuttersEnough"  type="radio"    default="0" label="COM_ELGERGON_DOMA_ARE_GUTTER_ENOUGH" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+            <!-- gramm 1 -->
+            <field name="gutterType1" type="radio"  label="COM_ELGERGON_GUTTER_TYPE_1" default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field name="gutterPC1" type="text" label="COM_ELGERGON_PIECE_SHORT" />
+            <field name="gutterF1"  type="sql"   query="select id as value, f as gutterF1 from #__elg_ergon_fs order by ordering" />
+
+            <!-- grammi 2 -->
+            <field name="gutterType2" type="radio" default="0" label="COM_ELGERGON_GUTTER_TYPE_2" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="gutterPC2" type="text" label="COM_ELGERGON_PIECE_SHORT" />
+            <field name="gutterF2"  type="sql"   query="select id as value, f as gutterF2 from #__elg_ergon_fs order by ordering" />
+
+            <!-- gramm 3 -->
+            <field name="gutterType3" type="radio" default="0"  label="COM_ELGERGON_GUTTER_TYPE_3" >
+                 <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="gutterPC3" type="text" label="COM_ELGERGON_PIECE_SHORT" />
+            <field name="gutterF3"  type="sql"   query="select id as value, f as gutterF3 from #__elg_ergon_fs order by ordering" />
+           <!-- telos grames -->
+
+            <field name="needsLeads"  type="radio"  default="0" label="COM_ELGERGON_DOMA_NEADS_LEADS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+            <field name="needsBuildPerimetric"  type="radio"  default="0" label="COM_ELGERGON_DOMA_BUILD_PERIMETRIC" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="buildPerimetricHeight" type="text" label="COM_ELGERGON_DOMA_BUILDPERIMETRIC_HEIGHT" class="right" />
+            <field name="idBuildPerimetricMaterial" type="sql" label="COM_ELGERGON_DOMA_BUILDPERIMETRIC_BUILDINGMATERIAL" query="SELECT id AS value, buildingMaterial AS idBuildPerimetricMaterial FROM haedf_elg_ergon_buildingmaterials where idProjectType = 1 ORDER BY ordering" />
+            <field name="buildPerimetricMaterialOther" type="text" label="COM_ELG_OTHER" />
+
+            <field name="needsPlaster"  type="radio"  default="0" label="COM_ELGERGON_DOMA_NEEDS_PLASTER" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="plasterMeters"  type="text"  label="COM_ELGERGON_DOMA_PLASTER_METERS_LABEL" class="right" />
+            <field name="areMetalsForCut"  type="radio"  default="0" label="COM_ELGERGON_DOMA_METALS_FOR_CUT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="areMetalForEnclose"  type="radio" default="0" label="COM_ELGERGON_DOMA_METALS_FOR_ENCLOSE" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+           
+            <field name="arePillars"  type="radio"  default="0" label="COM_ELGERGON_DOMA_ARE_PILLARS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="pillarsMeters"  type="text" label="COM_ELGERGON_PIECE_SHORT" class="right"/>
+          
+        
+
+            <!-- grammi -->
+            <field name="needsMarbleFill"  type="radio"  default="0" label="COM_ELGERGON_DOMA_NEEDS_MARBLE_FILL" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="marbleFillMeters"  type="text" label="COM_ELGERGON_DOMA_MARBLE_FILL_METERS"  class="right" />
+            <!-- telos grammi -->
+            <field name="areSideBuildings"  type="radio"  default="0" label="COM_ELGERGON_DOMA_ARE_SIDE_BUILDINGS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="joinInsulation"  type="text" label="COM_ELGERGON_DOMA_DOMAINSULATION" class="right" />
+            <field name="areObstacles"  type="radio" default="0" label="COM_ELGERGON_DOMA_ARE_OBSTACLES" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+            <field name="areObstaclesInsulation"  type="radio"  default="0" label="COM_ELGERGON_DOMA_OBSTACLE_INSULATION" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+           <field name="areEpoxic"  type="radio"  default="0" label="COM_ELGERGON_ARE_EPOXIC" >
+               <option value="0">JNO</option>
+                <option value="1">JYES</option>
+           </field>
+           <field name="areCables"  type="radio"  default="0" label="COM_ELGERGON_ARE_CABLES" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+           </field>
+            <field name="isWater"  type="radio"  default="0" label="COM_ELGERGON_ISWATER" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="waterSupplyNo"   type="text" label="COM_ELGERGON_WATER_SUPPLY_NO"  class="right" />
+            <field name="canWash"  type="radio"  default="0" label="COM_ELGERGON_CAN_WASH" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isNeighborWater"  type="radio"  default="0" label="COM_ELGERGON_FLOOR_ELEVATION_NEIGHBOUR_WATER"  >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="neighborName" type="text" label="COM_ELGERGON_NEIGHBOR_NAME" />
+            <field name="isCurrent"  type="radio"  default="0" label="COM_ELGERGON_IS_CURRENT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+
+
+            <field name="canWashComments"   type="textarea" rows="10" cols="80"   />
+            <field name="canTow"  type="radio"  default="0" label="COM_ELGERGON_FLOOR_ELEVATION_CAN_TOW" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="canTowComments"   type="textarea" rows="10" cols="80"   />
+            <field name="needsLicense"  type="radio"  default="0" label="COM_ELGERGON_FLOOR_ELEVATION_NEED_LICENSE" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="needsLicenseComments"   type="textarea" rows="10" cols="80"   />
+            <field name="isPhotoVoltPrediction"  type="radio"  default="0" label="COM_ELGERGON_IS_PHOTOVOLT_PREDICTION" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="domaHeight"  type="text" label="COM_ELGERGON_DOMA_DOMAHEIGHT" class="right" />
+            <field name="idMediaLift"  type="sql" label="COM_ELGERGON_DOMA_HOW_MEMBRANE_LIFT"  query="select id as value, mediaLift as idMediaLift from #__elg_ergon_medialift order by ordering" />
+            <field name="areMarbleLadders"  type="radio"  default="0" label="COM_ELGERGON_DOMA_MARBLELADDERS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+             <field name="isGenericPhotos"  type="radio"  default="0" label="COM_ELGERGON_LONG_DISTANCE_PHOTOS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+
+
+
+
+
+
+
+            <field name="buildingJoints"  type="text" label="COM_ELGERGON_DOMA_MARBLE_JOINTS" class="right"/>
+            <field name="solarBoiler"  type="text" label="COM_ELGERGON_DOMA_SOLAR_BOILER" class="right" />
+            <field name="airDuct"  type="text" label="COM_ELGERGON_DOMA_AIR_DUCT" class="right" />
+            <field name="pillar"  type="text" label="COM_ELGERGON_DOMA_PILLAR" class="right" />
+            <field name="climatistic"  type="text" label="COM_ELGERGON_DOMA_CLIMATISTIC" class="right" />
+            <field name="antenna"  type="text" label="COM_ELGERGON_DOMA_ANTENNA" class="right" />
+            <field name="badplaster"  type="text" label="COM_ELGERGON_DOMA_BAD_PLASTER" class="right"/>
+            <field name="roughplaster"  type="text" label="COM_ELGERGON_DOMA_ROUGH_PLASTER" class="right"/>
+            <field name="photovoltaic"  type="text" label="COM_ELGERGON_DOMA_PHOTOVOLTAIC" class="right"/>
+            <field name="chimney"  type="text" label="COM_ELGERGON_DOMA_CHIMNEY" class="right"/>
+            <field name="metalbars"  type="text" label="COM_ELGERGON_DOMA_METAL" class="right"/>
+            <field name="cables"  type="text" label="COM_ELGERGON_DOMA_CABLE" class="right"/>
+            <field name="web"  type="text" label="COM_ELGERGON_DOMA_WEB" class="right" />
+
+
+            <field name="oilPerYear"   type="text" label="COM_ELGERGON_OIL_PER_YEAR" class="right" required="true" />
+            <field name="electricityPerYear"   type="text" label="COM_ELGERGON_ELECTRICITY_PER_YEAR" class="right" required="true"/>
+            <field name="totalFrameNumber"   type="text" label="COM_ELGERGON_TOTAL_FRAME_NUMBER" class="right"/>
+            <field name="totalFrameArea"   type="text" label="COM_ELGERGON_TOTAL_FRAME_AREA" class="right"/>
+            <field name="idFrameType"   type="sql" label="COM_ELGERGON_FRAME_TYPE" query="SELECT id as value, frameType as idFrameType FROM #__elg_ergon_frametypes ORDER BY ordering" />
+            <field name="idGlassType"   type="sql" label="COM_ELGERGON_GLASS_TYPE" query="select id as value, glassType as idGlassType from #__elg_ergon_glasstypes order by ordering" />
+            <field name="areFramesRecent"  type="radio"  default="0" label="COM_ELGERGON_ARE_FRAME_RECENT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isSolarBoiler"   type="radio" default="0" label="COM_ELGERGON_IS_SOLAR_BOILER" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="burnerPower"   type="text" label="COM_ELGERGON_BURNER_POWER" class="right"/>
+
+            
+            
+        </fieldset>
+
+
+    </fields>
+</form>

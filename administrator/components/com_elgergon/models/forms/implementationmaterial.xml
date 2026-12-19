@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idImplementation" type="hidden" />
+        <!-- field 
+            name="idMaterial" 
+            type="sql" 
+            query="select m.id as value, concat(m.material, ' (' , mu.materialUnit, ') ') as idMaterial from #__elg_ergon_material m inner join #__elg_ergon_materialunit mu m.idUnit = mu.id order by m.material, mu.materialUnit" 
+            label="COM_ELGERGON_PERSONEL"  / -->
+        
+        <field name="quantity" type="text" label="COM_ELGERGON_QUANTITY" required="true"  class="right" />
+         <field
+            name="packetDate"
+            id="packetDateInput"
+            label="COM_ELGERGON_REFORM_DATE"
+            type="text"
+            class="span2"
+            readonly="readonly"
+            required="true"
+        />
+     
+     </fields>
+</form>

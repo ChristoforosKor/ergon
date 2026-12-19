@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <fieldset name="measurements" >
+            <field name="measurementsHypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" rows="10" cols="20" required="true" class="right" readonly="true" />
+            <field name="eqmeasurementsHypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" rows="10" cols="40" required="true" class="right" />
+            <field name="areaSM" label="COM_ELGERGON_AREA_SM" type="textarea"  filter="FLOAT" rows="10" cols="20"  required="true"  class="right"  readonly="true" />
+            <field name="eqareaSM" label="COM_ELGERGON_AREA_SM" type="textarea"  filter="FLOAT" rows="10" cols="40"  required="true"  class="right"/>
+            <field name="areaSMSub" label="COM_ELGERGON_AREA_SM_SUB" type="textarea"  filter="FLOAT" rows="10" cols="20"  required="true"   class="right"  readonly="true"/>
+            <field name="eqareaSMSub" label="COM_ELGERGON_AREA_SM_SUB" type="textarea"  filter="FLOAT" rows="10" cols="40"  required="true"   class="right"/>
+            <field name="moldMeters" type="textarea" label="COM_ELGERGON_STAMPED_MOLD_METERS" rows="10" cols="20"  required="true"    class="right"  readonly="true"/>
+            <field name="eqmoldMeters" type="textarea" label="COM_ELGERGON_STAMPED_MOLD_METERS" rows="10" cols="40"  required="true"    class="right"/>
+        </fieldset>
+        <fieldset name="techdata" >
+            <field name="opticalArea" type="radio" default="0" label="COM_ELGERGON_OPTICAL_VISUAL" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="madeFromUs" type="radio" default="0" label="COM_ELGERGON_STAMPED_MADE_FROM_US" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="idExternalPartner" type="sql" label="COM_ELGERGON_EXTERNAL_PARTNER" query="select id as value, externalPartner as idExternalPartner from #__elg_ergon_externalpartners where idPartnerType in (6,0) order by ordering, externalPartner" />
+            <field name="externalPartnerOther" type="text" label="COM_ELG_OTHER" />
+            <field name="idFloorType" type="sql" label="COM_ELGERGON_STAMPED_FLOOR_TYPE" query="select id as value, floortype as idFloorType from haedf_elg_ergon_floortypes order by ordering" />
+            <field name="isWithPress" type="radio" default="0" label="COM_ELGERGON_STAMPES_WITHPRESS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="needsStraight" type="radio" label="COM_ELGERGON_STAMPED_NEEDS_STRAIGHT" default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isNeedConcreteStraight" type="radio" label="COM_ELGERGON_STAMPED_CONCRETE_NEEDS_STRAIGHT" default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field
+                name="concreteNotOver6"
+                type="radio"
+                label="COM_ELGERGON_STUMPED_NOT_OVER_6"
+                deafault="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+        
+        <field
+            name="concreteNotOver10"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_NOT_OVER_10"
+            default="0"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        
+        <field
+            name="concreteSideMoisture"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_SIDE_MOISTURE"
+            default="0"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field
+            name="areObstaclesToCut"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_OBSTACLES_TO_CUT"
+            default="0"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field
+            name="doorObstacle"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_DOOR_OBSTACLE"
+            default="0"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field
+            name="isCustomerInformed"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_INFORM_FOR_DOOR"
+            default="0"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field
+            name="naylonCover"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_NAYLON_COVER"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field
+            name="isNaylonCoverInformed"
+            type="radio"
+            label="COM_ELGERGON_STAMPED_NAYLON_COVER_INFORMED"
+        >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        
+        
+       
+    </fieldset>
+        
+      
+    </fields>
+</form>

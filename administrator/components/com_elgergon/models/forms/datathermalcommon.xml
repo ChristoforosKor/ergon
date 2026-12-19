@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       
+           
+            <field
+                name="construction_year"
+                type="text"
+                label="Έτος Κατασκευής"
+                required="true"
+             >
+               </field>
+        
+            <field
+                name="power_provider_id"
+                type="sql"
+                label="Πάροχος Η/Ρ"
+                query="select id, provider from #__elg_power_provider"
+                key_field="id"
+                value_field="provider"
+             />
+                
+           
+            
+              <field
+                name="gaz_provider_id"
+                type="sql"
+                label="Πάροχος Φ/Α"
+                query="select id, natgaz_provider from #__elg_natgaz_provider"
+                key_field="id"
+                value_field="natgaz_provider"
+                
+             />
+                
+           
+             <field
+                name="heat_system_id"
+                type="sql"
+                query="select id as value, heat_system as heat_system_id from #__elg_ergon_heat_system"
+                label="Σύστημα Θέρμανσης"
+                required="true"
+             >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="cooling_system_id"
+                type="sql"
+                query="select id as value, cooling_system as cooling_system_id from #__elg_ergon_cooling_system"
+                label="Σύστημα Ψύξης"
+                required="true"
+             >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+        
+    </fields>
+</form>

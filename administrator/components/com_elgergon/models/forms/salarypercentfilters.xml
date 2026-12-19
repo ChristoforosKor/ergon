@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="isSubmited" default="1" type="hidden"/>
+        <field name="idPersonnel" type="sql" query="select u.id as value, u.name  as idPersonnel from #__users u inner join #__user_usergroup_map um on u.id = um.user_id and um.group_id = 17  order by value" 
+            label="COM_ELGERGON_PERSONEL"  >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+         <field name="idProject" type="sql" query="select p.id as value, concat('(',p.id, ')', ' ' ,projectType)  as idProject from #__elg_ergon_projects p inner join #__elg_ergon_projecttypes pt on p.idProjectType = pt.id order by p.id, projectType" 
+            label="COM_ELGERGON_PROJECT"  >
+             <option value="">COM_ELG_SELECT</option>
+         </field>
+        <field name="paymentDateFrom" type="text" label="COM_ELGERGON_DATE_FROM" readonly="true"  />
+        <field name="paymentDateTo" type="text" label="COM_ELGERGON_DATE_ΤΟ" readonly="true" />
+   </fields>
+</form>

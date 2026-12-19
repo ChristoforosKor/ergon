@@ -1,0 +1,30 @@
+<!--
+
+ 
+  * Project mate3rial edit form template.
+  * @package e-logism.joomla.ergon.site
+  * @subpackage layouts
+  * @author Christoforos J. Korifidis.
+  * 
+  
+-->
+    <tr>
+        <th>
+             [b1.proposalType;block=tr;headergrp=idProposalType]
+        </th>
+        <th class="right">
+            [b1.proposalCodeType;]
+        </th>
+        <th>
+           
+        </th>
+    </tr>
+       
+        <tr>
+            <td>[b1.proposal;block=tr;]</td>
+            <td class="right">[b1.proposalCodeType].[b1.proposalCode]</td>
+            <td> 
+                    <button class="btn btn-default" onclick="createProposal([b1.id])" >[propLabel]</button>
+                    <button class="btn btn-default" onclick="showCost([b1.id])" >Υπολογισμός Κόστους</button>
+            </td>
+        </tr>

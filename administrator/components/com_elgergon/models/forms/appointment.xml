@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectProjectState" type="hidden" />
+        <field name="idAppointmentType" type="hidden" />
+        <field name="idStepState" type="hidden" />
+        <field name="idProjectStep" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field
+                    
+            name="appointmentDate"
+            type="calendar"
+            label="COM_ELGERGON_DATE"
+            description="COM_ELGERGON_APPOINTMENT_DATE_DESC"
+            format="%Y-%m-%d %H:%M:%S"
+            required="true"
+        />
+        <field
+            name="appointmentTime"
+            type="text"
+            label="COM_ELGERGON_TIME"
+            description="COM_ELGERGON_APPOINTMENT_TIME_DESC"
+           
+        />
+        <field
+            name="appointmentDateRecorded"
+            type="calendar"
+            label="COM_ELGERGON_DATE_RECORDED"
+            description="COM_ELGERGON_APPOINTMENT_DATE_RECORDED_DESC"
+            format="%Y-%m-%d "
+        
+        />
+        <field
+               name="appointmentComments"
+               label="COM_ELGERGON_STATE_COMMENTS"
+               description="COM_ELGERGON_STATE_COMMENTS_APPOINTMENT_DESC"
+               type="textarea"
+               rows="10"
+              
+           />   
+        <field
+               name="isNotReallyInterest"
+               label="COM_ELGERGON_SUSPEND"
+               type="radio"
+               
+               
+        >
+            <option value="1" onclick="customerInterestClicked()" >COM_ELGERGON_STATE_IS_NOT_CUSTOMER_REALLY_INTEREST</option>
+            <option value="2" onclick="customerInterestClicked()" >COM_ELGERGON_SUSPEND_ONLY</option>
+        </field> 
+        <field
+               name="isSimpleDeliver"
+               label="COM_ELGERGON_SIMPLE_DELIVER_FORSTUDY"
+               description="COM_ELGERGON_STATE_IS_NOT_CUSTOMER_REALLY_INTEREST_DESC"
+               type="checkbox"
+              
+               value="1"
+        /> 
+        <field
+            name="idSalesMan"
+             label="COM_ELG_ERGON_USER_RESPONSIBLE"
+            type="sql"
+            query="select u.id as value, u.name as idSalesMan from haedf_users u inner join #__user_usergroup_map ug on u.id = ug.user_id and ug.group_id =17 and u.block=0"
+            
+        >
+        <option value="">COM_ELG_SELECT</option>
+        </field>    
+    </fields>
+</form>

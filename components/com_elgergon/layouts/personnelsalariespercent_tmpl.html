@@ -1,0 +1,33 @@
+<table class="table table-bordered" >
+    <p class="text-info">Παρακάτω βλέπετε τις αμοιβές των πωλητών προς πληρωμή.<br /> 
+        Πατώντας καταχώριση, οι παρακάτω αμοιβές θα καταχωριθούν  ημερομηνία πληρωμής την επιλεγμένη στο πεδίο "Ημερομηνία πληρωμής".<br /> 
+        Αν θέλετε να αλλάξετε κάποιο ποσό θα πρέπει να χρησιμοποιήσετε . (τελεία) για τον διαχωρισμό των δεκαδικών και κανένα σύμβολο για το διαχωρισμό των χιλιάδων. <br />
+        Αν θέλετε να εξαιρέσετε κάποια αμοιβή και να πληρωθεί αργότερα, αφήστε το αντίστοιχο πεδίο "Αμοιβή" κενό (όχι μηδέν). <br />
+    </p>                         
+    <thead>
+        <tr>
+            <th rowspan="2" >Συνεργάτης</th>
+            <th rowspan="2" >Ποσοστό (%)</th>
+            <th rowspan="2" >Έργον</th>
+            <th colspan="3">Αιτολογία</th>
+            <th rowspan="2">Αμοιβή</th>
+        </tr>
+        <tr>
+            <th>Ημερομηνία</th>
+            <th>Κίνηση</th>
+            <th>Ποσό</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>[b.name;block=tr]</td>
+            <td>[b.percent;frm=0,0]</td>
+            <td>[b.project_id]</td>
+            <td>[b.work_date;frm=dd/mm/yyyy]</td>
+            <td>[b.paymentOption]</td>
+            <td class="text-right">[b.baseFactor;frm=0.000,00]</td>
+            <td><input type="text" class="text-right" name="amount[[b.id]]" value="[b.amount;frm=0.00]" /></td>
+        </tr>
+    </tbody>
+</table>

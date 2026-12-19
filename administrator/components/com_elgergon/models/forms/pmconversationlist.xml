@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+     
+       <field
+            name="sender_id"
+            type="sql"
+            label="Αποστολέας"
+            key_field="id"
+            value_field="name"
+            query ="select u.id, u.name from #__users u   inner join #__user_usergroup_map ug on u.id = ug.user_id and u.block = 0 and ug.group_id in (17,19, 12, 14, 13) order by u.name "
+            default=""
+        >
+           <option value="">COM_ELG_SELECT</option>
+        </field>
+       <field
+            name="receiver_id"
+            type="sql"
+            label="Παραλήπτης"
+            key_field="id"
+            value_field="name"
+            query ="select u.id, u.name from #__users u   inner join #__user_usergroup_map ug on u.id = ug.user_id and u.block = 0 and ug.group_id in (17,19, 12, 14, 13) order by u.name "
+            default=""
+        >
+           <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field
+            name="project_id"
+            type="sql"
+            label="Έργο"
+            key_field="id"
+            value_field="project"
+            query ="select p.id, concat(p.id, '-', c.surname, ' ', c.firstName) as project from #__elg_ergon_projects p inner join #__elg_ergon_customers c on p.idCustomer  = c.id order by p.id desc"
+            default="" 
+        >
+           <option value="">COM_ELG_SELECT</option>
+        </field>
+       <field
+            name="send_date_from"
+            type="calendar"
+            label="Ημερομηνία από "
+            format="%d/%m/%Y"
+        />
+       <field
+            name="send_date_to"
+            type="calendar"
+            label="Ημερομηνία έως "
+            format="%d/%m/%Y"
+        />          
+        <field
+            name="is_read"
+            type="list"
+            label="Κατάσταση"
+            
+        >
+            <option value="2">COM_ELG_SELECT</option>
+            <option value="0">Αδιάβαστα</option>
+            <option value="1">Αναγνωσμένα</option>
+        </field>        
+    </fields>
+</form>

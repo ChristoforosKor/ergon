@@ -1,0 +1,36 @@
+<!--
+
+ 
+  * Project material e template.
+  * @package e-logism.joomla.ergon.site
+  * @subpackage layouts
+  * @author Christoforos J. Korifidis.
+  * 
+  
+-->
+    <table class="table table-condensed">
+        <thead>
+            <tr>
+                <td>[l.aa]</td>
+               
+                <td colspan="2">[l.material]</td>
+                <td>[l.unit]</td>
+                <td class="right" >[l.unitPrice]</td>
+                <td class="right" >[l.quantity]</td>
+                <td class="right" >[l.cost]</td>
+            </tr>
+        </thead>
+        <tfoot>
+            <tr>
+                <th colspan="6" class="right">[l.sum]</th><td class="right"><strong>[f.materialtotal;frm=0.000,00]</strong></td>
+            </tr>
+            <tr class="no-print"> 
+                <td colspan="7">
+                    <a class="btn btn-primary" href="[f.addlink]">[l.add]</a> 
+                    <a class="btn pull-right" href="[f.returnlink]">[l.returntoproject]</a>
+                </td>
+            </tr>
+        </tfoot>
+        
+        [onload;file=implementation_material_packet.html]
+    </table>

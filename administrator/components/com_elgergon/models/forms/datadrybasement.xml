@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <!-- fieldset name="measurements" >
+            <field name="measurementsadd" type="textarea" rows="10" cols="40" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE" />
+            <field name="measurementssubstract" type="textarea" rows="10" cols="40" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE_SUBSTRACT" />
+        </fieldset -->
+        <fieldset name="techdata" >    
+            <field name="idInsolationType" type="sql" label="COM_ELGERGON_DRY_BASEMENT_INSOLATION_TYPE" query="select id as value, insolationType as idInsolationType from #__elg_ergon_insolationtypes order by ordering" />
+            <field name="idBuildingMaterial" type="sql" query="SELECT id AS value, buildingMaterial AS idBuildingMaterial FROM haedf_elg_ergon_buildingmaterials where idProjectType = 4 ORDER BY ordering" value="1" label="COM_ELGERGON_DRY_BASEMENT_IS_WITH_BRICKS" />
+             <field name="idBuildingMaterialOther" type="text" label="COM_ELG_OTHER" />
+            <field name="opticalArea" type="radio" default="0" label="COM_ELGERGON_OPTICAL_VISUAL" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isThermalStudies" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_IS_THERMAL" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="idThermalOrganisation" type="sql" label="COM_ELGERGON_CARRIER" query="select id as value, thermalOrganisation as idThermalOrganisation from #__elg_ergon_thermalorganisations" />
+            <field name="isDelivered" type="radio" label="COM_ELGERGON_IS_DELIVERED_ON_COMPANY" default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isDigged" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_IS_DIGGED" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="digDepth" type="text"  label="COM_ELGERGON_DIG_DEPTH" />
+            <field name="needsMoreDig" type="radio" default="0"  label="COM_ELGERGON_NEEDS_MORE_DIG" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="moreDigDepth" type="text"  label="COM_ELGERGON_MORE_DIG_DEPTH" />
+            <field name="areMetalsCut" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_ARE_METALS_CUT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="areInTube" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_ARE_IN_TUBE" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="arePlasters" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_ARE_PLASTERS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isJoint" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_IS_JOINT" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="jointDepth" type="text"  label="COM_ELGERGON_WHAT_DEPTH" filter="float" />
+            <field name="areJoints" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_ARE_JOINTS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="idConcreteState" type="sql" query="SELECT id value, concreteState as idConcreteState FROM #__elg_ergon_concretestates order by ordering" label="COM_ELGERGON_DRY_BASEMENT_IS_CONCETE_GOOD" />
+            <field name="concreteNormMeters" type="text" label="COM_ELGERGON_DRY_BASEMENT_NORMMETERS" filter="FLOAT" />   
+            <field name="areTubesTouch" type="radio" default="1" label="COM_ELGERGON_DRY_BASEMENT_ARE_TUBES_TOUCH" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="areSpecialPoints" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_ARE_SPECIAL_POINTS" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isInLadder" type="radio" default="0" label="COM_ELGERGON_DRY_BASEMENT_IS_INLADDER" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field name="isLevel0Good" type="sql" query="SELECT id as value, areaHeightType as isLevel0Good FROM #__elg_ergon_areaheighttypes ORDER BY ordering" value="1" label="COM_ELGERGON_DRY_BASEMENT_IS_LEVEL0GOOD" />
+             
+            
+           
+        </fieldset>        
+       
+    </fields>
+
+</form>

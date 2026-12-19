@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        
+        <field name="idProjectStep" type="hidden" />
+             
+             <field name="idProjectStepState" type="sql" 
+            query="select id, stepState from #__elg_ergon_stepstates order by ordering"
+            key_field="id"
+            value_field="stepState"
+            label="COM_ELGERGON_STEP_STATE"
+
+           />
+            <field
+                name="stateDate"
+                type="calendar"
+                label="COM_ELGERGON_DATE"
+              
+                format="%Y-%m-%d"
+              
+
+            />
+             <field
+                name="stateComments"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                description="COM_ELGERGON_STATE_COMMENTS_APPLICATION_EDIT_DESC"
+                type="textarea"
+                rows="10"
+                required="true"
+            />
+             <field
+               name="isSimpleDeliver"
+               label="COM_ELGERGON_SIMPLE_DELIVER_FORSTUDY"
+               description="COM_ELGERGON_STATE_IS_NOT_CUSTOMER_REALLY_INTEREST_DESC"
+               type="checkbox"
+           
+               value="1"
+        /> 
+             
+        <field
+            name="idFinancialProgramState"
+            label="COM_ELGERGON_EDIT_FINANCIAL_STATE"
+            type="sql"
+            required="true"
+            query="select fp.id as value, fp.financialProgramState as idFinancialProgramState from  haedf_elg_ergon_financialprogramstate fp inner join haedf_elg_ergon_financialsprograms f on fp.idFinancialProgram = f.id and f.id = 2"
+
+        />
+	</fields>
+</form>

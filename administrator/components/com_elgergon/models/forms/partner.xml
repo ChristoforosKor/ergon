@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+         
+       
+        
+        <field
+            name="externalPartner"
+            label="COM_ELGERGON_FULLNAME"
+            type="text"
+            required="true"
+
+        />
+        <field
+            name="idPartnerType"
+            label="COM_ELGERGON_PARTNER_TYPE"
+            type="sql"
+            query="select id as value, partnerType as idPartnerType from #__elg_ergon_partnertypes where id in (6,7)"
+        />
+        <field
+            name="telephone"
+            label="COM_ELGERGON_TELEPHONE"
+            type="text"            
+        />
+        <field
+            name="email"
+            label="COM_ELGERGON_EMAIL"
+            type="text"            
+        />     
+    </fields>
+</form>

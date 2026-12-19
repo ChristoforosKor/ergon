@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <!-- field name="idProjectState" type="hidden" />
+        <field name="idPayment" type="hidden" />
+        <field name="idProject" type="hidden" / -->
+        <field name="idJobDeal" type="hidden" />
+        
+        
+        <field
+            name="amount"
+            label="COM_ELGERGON_PAYMENT_AMOUNT"
+            type="text"
+            class="right"
+            required="true"
+        />     
+        <field
+            name="installments"
+            label="COM_ELG_DEAL_INSTALLMENTS"
+            type="text"
+            class="right"
+           
+        />     
+        <field
+            name="comments"
+            label="COM_ELGERGON_STATE_COMMENTS"
+            type="textarea"
+            rows="10"
+            cols="80"
+          
+        />
+      <field 
+          name="idPaymentType"
+          label="COM_ELGERGON_PAYMENT_TYPE"
+          type="sql"
+          query="select id as value, paymentType as  idPaymentType  from #__elg_ergon_paymenttypes order by ordering"
+           required="true"
+        >
+          <option value="">COM_ELG_SELECT</option>
+      </field>
+       <field 
+          name="idPaymentOption"
+          label="COM_ELGERGON_PAYMENT_OPTION"
+          type="sql"
+          query="select id as value, paymentOption as idPaymentOption from #__elg_ergon_paymentoptions  order by ordering"
+         
+        />
+       
+       <field 
+          name="idPaymentAttribute"
+          label="COM_ELGERGON_PAYMENT_BANK_ACCOUNTS"
+          type="sql"
+          query="select id as value, paymentAttribute as idPaymentAttribute  from #__elg_ergon_paymentattributes where idPaymentOption = 2 order by ordering"
+        />
+       
+       <field 
+           name="expireDate"
+           label="COM_ELGERGON_PAYMENT_CHECK_EXPIRE_DATE"
+           type="text"
+           />
+       
+    </fields>
+</form>

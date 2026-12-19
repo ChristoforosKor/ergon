@@ -1,0 +1,35 @@
+<table class="table table-bordered" >
+                            
+    <thead>
+        <th>[l.date]</th>
+        <th>[l.partner]</th>
+        <th>[l.project]</th>
+        <th class="right">[l.days]</th>
+        <th class="right">[l.overdue]</th>
+    </thead>
+
+    <tbody>
+        <tr>
+            <td>[b.implementationDate;frm=dd/mm/yyyy;block=tr]</td>
+            <td>
+                [b.externalPartner]
+            </td>
+            <td>
+                [b.idProject] ([b.surname] [b.firstName])        
+            </td>
+            <td class="right">
+                <input type="hidden" name="idProject[]" value="[b.idProject]" />
+                <input type="hidden" name="idImplementation[]" value="[b.idImplemenation]" />
+                <input type="hidden" name="idProjectState[]" value="[b.idProjectState]" />
+                <input type="hidden" name="idPersonnel[]" value="[b.idPersonnel]" />
+                <input type="hidden" name="dayPayment[]" value="[b.dayPayment]" />
+                <input type="hidden" name="overduePayment[]" value="[b.overduePayment]" />
+                <input type="hidden" name="insurancePayment[]" value="[b.insurancePayment]" />
+                <input type="text" name="dayFraction[]" value="[b.payday]" [b.dayPayment;att='readonly="readonly"',atttrue=''] class="validate[required, custom[number]]"/>
+            </td>
+            <td class="right">
+                <input type="text" name="overHour[]" value="[b.overdue]" [b.dayPayment;att='readonly="readonly"',atttrue=''] class="validate[required, custom[number]]"/>
+            </td>
+        </tr>
+    </tbody>
+</table>

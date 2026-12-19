@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       <field
+            name="idProjectType"
+            type="sql"
+            label="COM_ELGERGON_PROJECT_TYPE"
+            key_field="id"
+            value_field="projectType"
+            query ="select id, projectType from #__elg_ergon_projecttypes order by ordering "            
+        >
+                <option value="">COM_ELG_SELECT</option>              
+        </field>
+       <field
+            name="year"
+            type="integer"
+            label="COM_ELGERGON_YEAR"
+            first="2014"
+            last="2025"
+            step="1"
+            required="true"
+        />
+    </fields>
+</form>

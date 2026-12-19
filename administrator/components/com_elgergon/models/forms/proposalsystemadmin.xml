@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id[]" type="hidden" />
+       
+        <field
+            name="category_id[]"
+            type="sql"
+            query="select id, category from #__elg_ergon_proposal_system_category"
+            key_field="id"
+            value_field="category"
+            label="Κατηγορία"
+        />
+            <field
+                name="glue[]"
+                type="text"
+                label="Κόλλα"
+               
+            />
+            <field
+                name="thermal_insulation[]"
+                type="text"
+                label="Θερμομόνωση"
+              
+            />
+            <field
+                name="basic_layer[]"
+                type="text"
+                label="Βάσικη Στρώση"
+            />
+                
+                  <field
+                name="coating[]"
+                type="text"
+                label="Επίχρισμα"
+            />  
+            <field
+                name="L[]"
+                type="text"
+                label="L"
+            />
+            
+            <field
+                name="lambda[]"
+                type="text"
+                label="Λάμδα"
+            />
+    </fields>
+</form>

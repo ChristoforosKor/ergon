@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata>
+	<layout title="COM_ELG_PM_MENU_CONVERSATION_LIST_SENDED_TITLE">
+        <message>
+            <![CDATA[COM_ELG_PM_MENU_CONVERSATION_LIST_SENDED_DESC]]>
+        </message>
+    </layout>
+</metadata>

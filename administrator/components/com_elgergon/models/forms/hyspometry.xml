@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+      
+        <fieldset name="measurements" >
+            <field name="hypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" rows="10" cols="20" class="right"  required="true" readonly="true"  />
+            <field name="eqhypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" rows="10" cols="40" class="right"  required="true"   />
+            
+            <field name="dryHeight"  type="textarea" label="COM_ELGERGON_DRY_HEIGHT" rows="10" cols="20" class="right"   required="true" readonly="true"  />
+            <field name="eqdryHeight"  type="textarea" label="COM_ELGERGON_DRY_HEIGHT" rows="10" cols="40" class="right"   required="true"   />
+            <field name="area"  type="textarea" label="COM_ELGERGON_DOMA_AREA"  rows="10" cols="20" class="right"  required="true" readonly="true"  />
+            <field name="eqarea"  type="textarea" label="COM_ELGERGON_DOMA_AREA"  rows="10" cols="40" class="right"  required="true"   />
+            <field name="perimeter"  type="textarea" label="COM_ELGERGON_DOMA_PERIMTRIC"  rows="10" cols="20" class="right"  required="true" readonly="true"  />
+            <field name="eqperimeter"  type="textarea" label="COM_ELGERGON_DOMA_PERIMTRIC"  rows="10" cols="40" class="right"  required="true"   />
+            
+            
+        </fieldset>
+        <fieldset name="measurementFace">
+            <field name="measurementArea" type="textarea" label="COM_ELGERGON_THERMAL_METERS" rows="10" cols="20"  required="true" class="right" readonly="true" />
+            <field name="eqmeasurementArea" type="textarea" label="COM_ELGERGON_THERMAL_METERS" rows="10" cols="40"  required="true" class="right" />
+            
+            <field name="measurementFrameMeters" type="textarea" label="COM_ELGERGON_THERMAL_FRAME_METERS"  rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurementFrameMeters" type="textarea" label="COM_ELGERGON_THERMAL_FRAME_METERS"  rows="10" cols="40"  required="true"  class="right" />
+            
+            <field name="measurementCornerStuff" type="textarea" label="COM_ELGERGON_THERMAL_CORNERSTUFF"  rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurementCornerStuff" type="textarea" label="COM_ELGERGON_THERMAL_CORNERSTUFF"  rows="10" cols="40"  required="true"  class="right"  />
+            
+            <field name="measurementSkoties" type="textarea" label="COM_ELGERGON_THERMAL_SKOTIES" rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurementSkoties" type="textarea" label="COM_ELGERGON_THERMAL_SKOTIES" rows="10" cols="40"  required="true"  class="right" />
+            
+            <field name="measurmentKornizes" type="textarea" label="COM_ELGERGON_THERMAL_KORNIZES"  rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurmentKornizes" type="textarea" label="COM_ELGERGON_THERMAL_KORNIZES"  rows="10" cols="40"  required="true"  class="right" />
+            
+            <field name="measurementBoxesPipes" type="textarea" label="COM_ELGERGON_THERMAL_BOXPIPES" rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurementBoxesPipes" type="textarea" label="COM_ELGERGON_THERMAL_BOXPIPES" rows="10" cols="40"  required="true"  class="right"/>
+            
+            <field name="measurementLampades" type="textarea" label="COM_ELGERGON_MEASUREMENTS_LAMPADES" rows="10" cols="20"  required="true"  class="right" readonly="true" />
+            <field name="eqmeasurementLampades" type="textarea" label="COM_ELGERGON_MEASUREMENTS_LAMPADES" rows="10" cols="40"  required="true"  class="right"  />
+       </fieldset>
+       <fieldset name="measurementsDryBasement">
+            <field name="measurementsadd" type="textarea" rows="10" cols="20" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE"  required="true" class="right"  readonly="true"/>
+            <field name="eqmeasurementsadd" type="textarea" rows="10" cols="40" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE"  required="true" class="right"/>
+            
+            <field name="measurementssubstract" type="textarea" rows="10" cols="20" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE_SUBSTRACT"  required="true" class="right"  readonly="true"/>
+            <field name="eqmeasurementssubstract" type="textarea" rows="10" cols="40" label="COM_ELGERGON_DRY_BASEMENT_EXACT_MEASURE_SUBSTRACT"  required="true" class="right" />
+            
+       </fieldset>
+        <fieldset name="measurementsGutters">
+            <field name="measurements" type="textarea" rows="10" cols="20" label="COM_ELGERGON_GUTTER_LENGTH"  required="true" class="right"  readonly="true"/>
+            <field name="eqmeasurements" type="textarea" rows="10" cols="40" label="COM_ELGERGON_GUTTER_LENGTH"  required="true" class="right"/>
+            
+            <field name="downloadMeters" type="textarea" rows="10" cols="20" label="COM_ELGERGON_GUTTER_DOWNLOAD_METERS"  required="true" class="right"  readonly="true"/>
+            <field name="eqdownloadMeters" type="textarea" rows="10" cols="40" label="COM_ELGERGON_GUTTER_DOWNLOAD_METERS"  required="true" class="right"/>
+            
+            <field name="corners" type="textarea" rows="10" cols="20" label="COM_ELGERGON_GUTTER_CORNERS"  required="true" class="right"  readonly="true"/>
+            <field name="eqcorners" type="textarea" rows="10" cols="40" label="COM_ELGERGON_GUTTER_CORNERS"  required="true" class="right" />
+            
+            <field name="corners45" type="textarea" rows="10" cols="20" label="COM_ELGERGON_GUTTER_CORNERS45"  required="true" class="right"  readonly="true"/>
+            <field name="eqcorners45" type="textarea" rows="10" cols="40" label="COM_ELGERGON_GUTTER_CORNERS45"  required="true" class="right"/>
+       </fieldset>
+       <fieldset name="measurementsdryasphaltic" >
+          
+           
+            <field name="measuremetnsareasubt"  type="textarea" label="COM_ELGERGON_DOMA_AREA_SUBT" class="right"  rows="10" cols="40" required="true" />
+          
+            <field name="measuremetnshypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" class="right" rows="10" cols="20" required="true" readonly="true" />
+            <field name="eqmeasuremetnshypsometries" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES" class="right" rows="10" cols="40" required="true" />
+            
+            <field name="measurementsarea"  type="textarea" label="COM_ELGERGON_DOMA_AREA" class="right"   rows="10" cols="20" required="true" readonly="true" />
+            <field name="eqmeasurementsarea"  type="textarea" label="COM_ELGERGON_DOMA_AREA" class="right"   rows="10" cols="40"  required="true"  />
+            
+            <field name="measurementsPerimeter"  type="textarea" label="COM_ELGERGON_DOMA_PERIMTRIC" class="right"  rows="10" cols="20"   required="true" readonly="true" />
+            <field name="eqmeasurementsPerimeter"  type="textarea" label="COM_ELGERGON_DOMA_PERIMTRIC" class="right"  rows="10" cols="40" required="true"  />
+            
+            <field name="mesuremetnsdryHeight"  type="textarea" label="COM_ELGERGON_DRY_HEIGHT" class="right"  rows="10" cols="40"  required="true" />
+            
+        </fieldset>
+         <fieldset name="floorelevation" >
+            <field name="measurementsHypsometriesOutside"  type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES"  rows="10" cols="20"  class="right"  required="true"   readonly="true"  />
+            <field name="eqmeasurementsHypsometriesOutside"  type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES"  rows="10" cols="40"  class="right"  required="true"  />
+            
+            <field name="measurementsHypsometriesInside" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES_INSIDE" rows="10" cols="20" class="right" required="true"  readonly="true" />
+            <field name="eqmeasurementsHypsometriesInside" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES_INSIDE" rows="10" cols="40" class="right" required="true"  />
+            
+            <field name="measurementAreaInside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS_INSIDE"  rows="10" cols="20"  class="right"  required="true"    readonly="true"  />
+            <field name="eqmeasurementAreaInside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS_INSIDE"  rows="10" cols="40"  class="right"  required="true"   />
+            
+           
+            
+            <field name="measurementAreaOutside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS"   rows="10" cols="20"  class="right"  required="true"   readonly="true"  />
+            <field name="eqmeasurementAreaOutside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS"   rows="10" cols="40"  class="right"  required="true"   />
+            
+            <field name="measurementPerimetricInside"  type="textarea" label="COM_ELGERGON_PERIMTRIC_INSIDE"   rows="10" cols="20" class="right"  required="true"   readonly="true"  />
+            <field name="eqmeasurementPerimetricInside"  type="textarea" label="COM_ELGERGON_PERIMTRIC_INSIDE"   rows="10" cols="40" class="right"  required="true"  />
+            
+            <field name="measurementPerimetricOutside"  type="textarea" label="COM_ELGERGON_PERIMTRIC"   rows="10" cols="20"  class="right"  required="true"   readonly="true"  />
+            <field name="eqmeasurementPerimetricOutside"  type="textarea" label="COM_ELGERGON_PERIMTRIC"   rows="10" cols="40"  class="right"  required="true"     />
+            
+        </fieldset>
+    </fields>
+</form>

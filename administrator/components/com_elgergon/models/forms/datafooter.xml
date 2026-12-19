@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       
+            <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+            <field
+                name="idNextStep"
+                type="sql"
+                query="select id as  value, nextStep as idNextStep from #__elg_ergon_projectnextsteps where idStep= 2 order by ordering"
+                label="COM_ELGERGON_NEXT_STEP"
+                required="true"
+             >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+        
+            <field
+                name="idAppointmentType"
+                type="sql"
+                query="select id as value, appointmentType as idAppointmentType from #__elg_ergon_appointment_types where id > 3"
+                label="COM_ELGERGON_APPOINTMENT_TYPE"
+                required="true"
+             >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            
+             <field
+                name="appointmentDate"
+                type="text"
+                label="COM_ELGERGON_DATE_PROGRAMMED_APPOINTMENT_FROM"
+                required="true"
+                readonly="readonly" />
+             <field
+                name="appointmentDateTo"
+                type="text"
+                label="COM_ELGERGON_DATE_PROGRAMMED_APPOINTMENT_ΤΟ"
+                required="true"
+                readonly="readonly" />
+        
+        
+        
+        
+        <field
+            name="stateComments"
+            type="textarea"
+            rows="10"
+            cols="80"
+            label="COM_ELGERGON_TECHNICIAN_Comments"
+            required="true"
+        />
+        
+        <field
+                name="sendMail"
+                type="text"
+                label="COM_ELGERGON_EMAIL_SEND"
+                />
+        <field
+                name="sendFax"
+                type="text"
+                label="COM_ELGERGON_FAX_SEND"
+                />
+         <field
+                name="sendAddress"
+                type="text"
+                label="COM_ELGERGON_ADDRESS_SEND"
+                />
+        
+    </fields>
+</form>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        
+<field name="idBeto" type="sql" query="select id as value, betonType as idBeto from #__elg_ergon_betontype"  required="true" >
+    <option value="">COM_ELG_SELECT</option>
+</field> 
+<field name="idGarbiloBeto" type="sql" query="select id as value, betonType as idGarbiloBeto from #__elg_ergon_betontype" required="required" >
+    <option value="">COM_ELG_SELECT</option>
+</field> 
+<field name="isShipmentPhotoOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="betonQuantity" type="text"  required="required" /> 
+<field name="fiberQuantity" type="text" required="required" /> 
+<field name="color" type="text" required="required" /> 
+<field name="dilution" type="text"  required="required" /> 
+<field name="tempereratureBeton" type="text"  required="required" />
+<field name="temperatureFinishing" type="text"  required="required" />
+<field name="moistureDuringFinish" type="text" required="required"  />
+<field name="timeBetweenWashAndFinish" type="text"  required="required" />
+<field name="idJointDimension" type="sql" query="select id as value, jointDimension as idJointDimension from #__elg_ergon_jointdimension" required="required" /> 
+<field name="isJoinDimensionOk" type="radio"  required="required" >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field>
+<field name="isOpticalVisual" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="isSignPlacedOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="idGarbagePlace" type="sql" query="select id as value, garbagePlace as idGarbagePlace from #__elg_ergon_garbageplace"  required="required" >
+    <option value="">COM_ELG_SELECT</option>
+</field>
+    </fields>
+</form>

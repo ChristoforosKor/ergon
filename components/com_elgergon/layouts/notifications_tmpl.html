@@ -1,0 +1,27 @@
+<!--
+
+ 
+  * Project mate3rial edit form template.
+  * @package e-logism.joomla.ergon.site
+  * @subpackage layouts
+  * @author Christoforos J. Korifidis.
+  * 
+  
+-->
+
+            <tr>
+                <td style="padding:5px;background-image:url('media/com_elgergon/images/486.GIF');background-position: center; background-repeat: no-repeat; " ><a onclick="javascript:loadMessage([b.idUser],[b.id], this)"  style="background-color:white;padding: 5px 0 5px 0;cursor: pointer" >[b.stateDate;block=tr;frm=dd/mm/yyyy]</a></td>
+                <td style="text-align: right;padding:5px">[b.delay]</td>
+                <td style="padding:5px;" ><a href="http://ergon.krimatoglou.e-logism.gr/index.php?option=com_elgergon&view=project&id=[b.idProject]&Itemid=113#projectSteps">[b.projectType] ([b.idProject])</a></td>
+                <td style="padding:5px"  >[b.customername]</td>
+                <td style="padding:5px"  >[b.telephone] [b.mobile] [b.customeremail]</td>
+                <td style="padding:5px"  >[b.projectStep] - [b.stepState]</td>                
+            </tr>
+            
+            <tr style="border-bottom: 1px solid black;" >
+                <td colspan="6"  >
+                    <span style="text-decoration:underline" >Παρατηρήσεις</span><br />
+                    [b.stateComments;block=tr]
+                </td>
+            </tr>
+

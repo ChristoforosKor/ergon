@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field name="idExistingProblemAction" type="sql" required="true" query="select id as value, existingProblemAction as idExistingProblemAction  from #__elg_ergon_existingproblemaction" label="COM_ELGERGON_ACTION" />
+    </fields>
+</form>

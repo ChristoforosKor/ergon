@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+         <field name="idProjectState" type="hidden" />
+        <!-- field name="idProjectState" type="SQLFiltered" 
+               label="COM_ELGERGON_ID_PROJECTSTATE"
+               query="select id as value , concat(stateDate, '-',  LPAD(CONVERT(idProjectState,CHAR(8)),8,'0')) as idProjectState from #__elg_ergon_projects_projectsstates {filter} order by idProjectState desc"  filter="0" filtercol="idProject" / -->
+        <field name="idUser" type="hidden" />
+        <field
+            name="callNumber"
+            label="COM_ELGERGON_CALL_NUMBER"
+            type="text"
+            required="true"
+
+        />
+        <field
+            name="callDate"
+            label="COM_ELGERGON_CALL_DATE"
+            type="calendar"
+            required="true"
+        />
+        <field
+            name="callTime"
+            label="COM_ELGERGON_TIME"
+            type="text"
+            required="true"
+        />
+        <field
+            name="callDuration"
+            label="COM_ELGERGON_CALL_DURATION"
+            type="text"
+            required="true"
+        />
+        <field
+            name="comments"
+            label="COM_ELGERGON_STATE_COMMENTS"
+            type="textarea"
+            rows="10"        
+            cols="80"
+        />
+    </fields>
+</form>

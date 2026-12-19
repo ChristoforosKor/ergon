@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field
+                name="city_id"
+                type="sql"
+                label="Πόλη"
+                key_field="id"
+                value_field="city"
+                query ="select id, city from #__elg_clima_city "
+                required="true"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+             <field
+                name="isolation_thick"
+                type="text"
+                label="Πάχος Carbobeton"
+                
+            >                
+            </field>
+                  <field
+                name="felizol_thick"
+                type="text"
+                label="Πάχος Φελιζόλ"
+                
+            >                
+            </field>
+              <field
+                name="bu"
+                type="text"
+                label="ΒΘ"                
+            >                
+            </field>
+            <field
+                name="by"
+                type="text"
+                label="ΒΨ"                
+            >                
+            </field>    
+            <field
+                name="total_cost"
+                type="text"
+                label="Τελική Τιμή"                
+            >                
+            </field>    
+            <field
+                name="discount_prc"
+                type="text"
+                label="Έκπτωση %"                
+            >                
+            </field>
+            <field
+                name="labor_cost"
+                type="text"
+                label="Κόστος Εργασιών"                
+            >                
+            </field> 
+            <field
+                name="material_cost"
+                type="text"
+                label="Κόστος Υλικών"                
+            >                
+            </field>
+            
+               <field
+                name="material_cost2"
+                type="text"
+                label="Κόστος Θερμοσίφωνα"                
+            >                
+            </field>
+            
+            <field
+                name="total_cost"
+                type="text"
+                label="Ολικό Κόστος"                
+            >                
+            </field> 
+    </fields>
+</form>

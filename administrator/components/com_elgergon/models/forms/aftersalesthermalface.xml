@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+    <field name="areLambadesOk" type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    <field name="idCoverAreaMaterial" type="sql" query="select id as value, cover as idCoverAreaMaterial from #__elg_ergon_afcover" required="required">
+        <option value="">COM_ELG_SELECT</option>        
+          
+    </field>
+    <field name="isMarblePointDry" type="radio" required="required">
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>  
+    </field>
+    <field name="isFloorFillOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    
+    <field name="isCustomerRegulationInformed"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    <field name="isCustomerVatoInformed" type="radio" required="required" >
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>  
+    </field>
+     <field name="isDryIfNeededOk"   type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field>
+    
+    <field name="isTubeAntennas"   type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+     <field name="isLowerPolysterineOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    
+    <field name="isMastichTapNeed"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    <field name="idMastichPoint" type="sql" query="select id as value, mastichPoint as idMastichPoint from #__elg_ergon_mastichpoint where id in (1,4)" >
+        <option value="">COM_ELG_SELECT</option>
+    </field>    
+    <field name="isVismataOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    <field name="areDangareousPoint"  type="radio" required="required" >        <option value="0">JNO</option>        <option value="1">JYES</option>    </field> 
+    
+    <field name="gluekind"  type="text" required="required" />
+    <field name="isCleanUpOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+    <field name="isEdgeOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field> 
+     <field name="isEdgeRightMethodOk"  type="radio" required="required" >        
+        <option value="0">JNO</option>        
+        <option value="1">JYES</option>    
+    </field>
+    
+    <field name="isOpticalVisualOk" type="radio" required="required" >
+        <option value="0">JNO</option>
+        <option value="1">JYES</option>
+    </field>
+    <field name="isThermalVisualOk" type="radio" required="required" >
+        <option value="0">JNO</option>
+        <option value="1">JYES</option>
+    </field> 
+    <field name="isSignPlaced" type="radio" required="required"  >
+        <option value="0">JNO</option>
+        <option value="1">JYES</option>
+    </field> 
+     <field name="idSystem" type="sql" query="select id as value, systemtype from haedf_elg_ergon_afsystemtype" required="required"  >
+        <option value="">COM_ELG_SELECT</option>
+    </field> 
+    <field name="idGarbagePlace" type="sql" query="select id as value, garbagePlace as idGarbagePlace from #__elg_ergon_garbageplace"  required="required" >
+        <option value="">COM_ELG_SELECT</option>
+    </field>
+    <field
+                name="afComments"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                description="COM_ELGERGON_STATE_COMMENTS_APPLICATION_EDIT_DESC"
+                type="textarea"
+                rows="10"
+                
+               
+               
+            />
+    
+    <field name="colorcode"  type="text" required="required" />
+    
+    </fields>
+</form>

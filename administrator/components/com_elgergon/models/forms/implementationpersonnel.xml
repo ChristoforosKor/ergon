@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idImplementation" type="hidden" />
+        <field name="idPersonnel" type="sql" query="select id as value, externalPartner  as idPersonnel from #__elg_ergon_externalpartners where idPartnerType in (6,7) order by externalpartner" 
+        label="COM_ELGERGON_PERSONEL"  />
+        
+        
+        <field name="idProjectRole" type="sql" query="select id as value, projectRole   as idProjectRole from #__elg_ergon_projectroles order by ordering" 
+        label="COM_ELGERGON_IMPLEMENTATION_ROLE"/>
+      
+          <field
+            name="packetDate"
+            id="packetDateInput"
+            label="COM_ELGERGON_REFORM_DATE"
+            type="text"
+            class="span2"
+            readonly="readonly"
+            required="true"
+        />
+          
+           
+     </fields>
+</form>

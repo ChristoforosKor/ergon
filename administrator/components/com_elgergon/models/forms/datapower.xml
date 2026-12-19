@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <fieldset name="techdata" >
+            <field name="provider_id"  rquired="true" label="Υφιστάμενο Πάροχος" type="sql"   query="select id as value, provider as provider_id from #__elg_power_provider order by  id" />
+            <field name="contract_category_id"  required="true" label="Είδος Τιμολογίου" type="sql"   query="select id as value, contract_category as contract_category_id from #__elg_power_contract_category order by  id" />
+            <field name="voltage_id"  type="sql" required="true" label="Τάση"  query="select id as value, voltage as voltage_id from #__elg_power_voltage order by  id" />
+            
+            <field name="kwh_cost" required="true"  type="text" label="Τιμή kwh" />
+            <field name="power_cost" required="true"  type="text" label="Τιμή Ισχύος" />
+            <field name="guarantee" required="true"  type="text" label="Εγγύηση" />
+            <field name="has_rest"   type="checkbox" label="Έχει ανεξόφλητη οφειλή" />
+            <field name="has_settlement"   type="checkbox" label="Έχει ρύθμιση" />            
+        </fieldset>
+    </fields>
+</form>

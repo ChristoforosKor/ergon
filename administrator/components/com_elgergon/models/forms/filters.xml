@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="isSubmited" default="1" type="hidden"/>
+        <field name="implementationDateFromVisible" type="text" 
+               label="COM_ELGERGON_DATE_FROM" readonly="true"  />
+        <field name="implementationDateToVisible" type="text" 
+               label="COM_ELGERGON_DATE_ΤΟ" readonly="true"  />
+        
+        <field name="paymentDateFromVisible" type="text" 
+               label="COM_ELGERGON_DATE_FROM" readonly="true"  />
+        <field name="paymentDateToVisible" type="text" 
+               label="COM_ELGERGON_DATE_ΤΟ" readonly="true" />
+         <field
+            name="telephone"
+            label="COM_ELGERGON_TELEPHONE"
+            type="text"
+            class="only-number"
+        />
+        
+        <field
+            name="idCustomer"
+            label="COM_ELGERGON_SURNAME"
+            type="text"
+        />
+        <field
+            name="customer"
+            label="COM_ELGERGON_SURNAME"
+            type="text"
+            
+        />
+        <field
+            name="idProject"
+            label="COM_ELGERGON_PROJECT_ID"
+            type="text"
+        />
+        
+         <field
+            name="idProjectStepState"
+            label="COM_ELGERGON_STEP_STATE"
+            type="sql"
+            default=""
+            query="select id as value, stepState as idProjectStepState from #__elg_ergon_stepstates order by ordering"
+        >
+             <option value="">COM_ELG_SELECT</option>
+             <option value="0">COM_ELG_ERGON_NOCOMPLETE</option>
+         </field>
+         
+        <field
+                name="idProjectState"
+                type="sql"
+                label="COM_ELGERGON_PROJECT_STATE"
+                key_field="id"
+                value_field="projectState"
+                query ="select id, projectState from #__elg_ergon_projectstates where id not in (90, 100, 15, 2, 5) and id >=10 order by ordering "
+            >
+                <option value="">COM_ELG_SELECT</option>       
+                <option value="-1">COM_ELGERGON_BEFORE_DEAL</option>         
+        </field> 
+         
+         <field
+                name="laborYear"
+                type="text"
+                label="COM_ELGERGON_CONTRACT_LABOR_YEAR"
+                
+        />                  
+         
+         <field
+                name="delay"
+                type="text"
+                label="COM_ELG_ERGON_DELAY"
+                
+        />
+         
+        <field
+            name="idProjectType"
+            label="COM_ELGERGON_PROJECT_TYPE"
+            type="sql"
+            query="select id as value, projectType as idProjectType from #__elg_ergon_projecttypes order by ordering"
+        >
+             <option value="">COM_ELG_SELECT</option>
+        </field>
+         <field
+            name="idPaymentType"
+            label="COM_ELGERGON_PAYMENT_TYPE"
+            type="sql"
+            query="select id as value, paymentType as  idPaymentType from #__elg_ergon_paymenttypes order by ordering"
+        >
+             <option value="0">COM_ELG_SELECT</option>
+         </field>
+         
+        <field
+            name="idProjectStep"
+            label="COM_ELGERGON_STEP"
+            type="sql"
+            query="select id as value, projectStep as idProjectStep, stepCode,ordering from #__elg_ergon_projectsteps order by ordering, stepCode"
+        >
+             <option value="0">COM_ELG_SELECT</option>
+        </field>
+         
+        <field
+            name="idMaterial"
+            label="COM_ELGERGON_MATERIAL"
+            type="sql"
+            query="select id as value, material as  idMaterial from #__elg_ergon_material order by material"
+        >
+             <option value="">COM_ELG_SELECT</option>
+        </field>
+        
+         <field
+            name="idFinancialProgram"
+            label="COM_ELGERGON_FINANCIAL_PROGRAM"
+            type="sql"
+            query="select concat(f.id,'-0') as value, f.financialProgram  as idFinancialProgram from haedf_elg_ergon_financialsprograms f where f.id > 0
+                    union
+                    select concat(f.id,'-', fs.id) , concat(f.financialProgram, '/ ', fs.financialProgramState) from haedf_elg_ergon_financialsprograms f inner join haedf_elg_ergon_financialprogramstate fs on fs.idFinancialProgram = f.id
+                    order by idFinancialProgram"
+        >
+             <option value="">COM_ELG_SELECT</option>
+        </field>
+         <field
+                name="idUserCreated"
+                type="sql"
+                label="COM_ELGERGON_CUSTOMER_USER_APPLY"
+                key_field="id"
+                value_field="username"
+                query ="select distinct u.id, u.username from #__users  u inner join #__user_usergroup_map  m on m.user_id = u.id and (group_id = 10 or group_id = 12 or group_id = 17) order by username"
+                tabindex="1"
+                
+            >
+             <option value="">COM_ELG_SELECT</option>
+         </field>
+    </fields>
+</form>

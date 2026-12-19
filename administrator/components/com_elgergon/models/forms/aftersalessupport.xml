@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+  
+        
+    <field name="isSurfaceOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isBondageMembraneOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isBondageMembraneColorOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isBondageMembraneGutterOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isBondageMembraneAirOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isBondageMembraneOverhungOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isPilarOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isMastichOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isGutterEntranceOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+    <field name="isThermalVisualOk" type="radio" required="required" ><option value="0">JNO</option><option value="1">JYES</option></field> 
+   
+  
+   
+
+<field name="isSignPlacedOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="idGarbagePlace" type="sql" query="select id as value, garbagePlace as idGarbagePlace from #__elg_ergon_garbageplace"  required="required" >
+    <option value="">COM_ELG_SELECT</option>
+</field>
+    <field
+                name="afComments"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                description="COM_ELGERGON_STATE_COMMENTS_APPLICATION_EDIT_DESC"
+                type="textarea"
+                rows="10"
+               
+            />
+    </fields>
+</form>

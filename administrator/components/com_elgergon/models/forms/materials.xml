@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="language" type="hidden" default="el-GR" />
+        <field name="idProjectType" type="sql" 
+            query="select id as value, projectType as idProjectType from haedf_elg_ergon_projecttypes order by ordering"
+             label="COM_ELGERGON_PROJECT_TYPE" 
+        >
+        </field>
+        <field
+            name="code"
+            label="COM_ELGERGON_CODE"
+            type="text"
+            required="true"
+
+        />
+        <field
+            name="material"
+            label="COM_ELGERGON_MATERIAL"
+            type="texτ"
+            required="true"
+        />
+        <field
+            name="idUnit"
+            label="COM_ELGERGON_UNIT"
+            type="sql"
+            query="select id as value, materialunit as idUnit from haedf_elg_ergon_materialunit order by materialunit"
+        />
+        <field
+            name="unitprice"
+            label="COM_ELGERGON_UNIT_PRICE"
+            type="text"
+            />
+        <!-- field
+            name="idUnitBuy"
+            label="COM_ELG_ERGON_UNIT_BUY"
+            type="sql"
+            query="select id as value, materialunit as idUnitBuy from haedf_elg_ergon_materialunit order by materialunit"
+        / -->
+        <field
+            name="unitPriceBuy"
+            label="COM_ELG_ERGON_UNIT_PRICE_BUY"
+            type="text"
+            />
+    </fields>
+</form>

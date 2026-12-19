@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id" type="hidden" />
+        <field name="connection_id" type="hidden" />
+        
+        <field
+            name="invoice_type_id"
+            type="sql"
+            query = "select id as value, invoice_type as invoice_type_id from #__elg_deal_invoice_type"
+            label="COM_ELG_ERGON_FILE_TYPE"
+        />
+            <field
+                name="invoice_file"
+                type="File"
+                label="COM_ELGERGON_FILE"
+               
+            />
+            
+	</fields>
+</form>

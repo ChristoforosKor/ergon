@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+ 
+
+    <field name="productionDate" type="calendar" />
+    <field name="idCarbobeton" type="list" >
+        <option value="">COM_ELG_SELECT</option>
+        <option value="1">1</option>
+        <option value="1">2</option>
+        <option value="1">3</option>
+        <option value="1">4</option>
+    </field>
+    <field name="isPerimetricFilmOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isJointInternalOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="internalJointPlace" type="text" />
+    <field name="isJointExternalOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="extrnalJointPlace" type="text" />
+    <field name="isGutterCheckOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isCustomerDryInformed" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isOpticalImageOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="glueUsed" type="text" required="required"   />
+    <field name="tileSizeAndQuality" type="text" required="required"  />
+    <field name="idResin" type="sql" query="select id as value, resinOption as idResin from #__elg_ergon_resinoption" required="required"  >    
+        <option value="">COM_ELG_SELECT</option>
+      
+    </field> 
+    <field name="timeBetweenBetonAndTiles" type="text" required="required"  />
+    <field name="hasHydraulicPhotoDeliverd" type="radio" required="required"  />
+<field name="isSignPlacedOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="idGarbagePlace" type="sql" query="select id as value, garbagePlace as idGarbagePlace from #__elg_ergon_garbageplace"  required="required" >
+    <option value="">COM_ELG_SELECT</option>
+</field>
+<field
+                name="afComments"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                description="COM_ELGERGON_STATE_COMMENTS_APPLICATION_EDIT_DESC"
+                type="textarea"
+                rows="10"
+               
+            />
+    </fields>
+</form>

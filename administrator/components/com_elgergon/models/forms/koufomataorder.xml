@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+         <field
+            name="id[]"
+           type="hidden"
+        />
+        <field
+            name="project_state_id"
+           type="hidden"
+        />
+         <field
+            name="project_proposal_id"
+           type="hidden"
+        />
+         
+        <field
+            name="shutter_type_id[]"
+            type="sql"
+            label="ΕΙΔΟΣ"
+            key_field="id"
+            value_field="shutter_type"
+            query ="select id, shutter_type from #__el_koufoma_shutter_type "
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field
+            name="opening_type_id[]"
+            type="sql"
+            label="ΑΝΟΙΓΜΑ"
+            key_field="id"
+            value_field="opening_type"
+            query ="select id, opening_type from #__el_koufoma_opening_type "
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field
+            name="isDroped[]"
+            type="list"
+            label="ΑΝΑΚΛΙΣΗ"
+            
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+            <option value="1">JYes</option>
+            <option value="0">JNo</option>
+        </field>
+        
+        <field
+            name="thincover_id[]"
+            type="sql"
+            label="ΣΙΤΑ"
+            key_field="id"
+            value_field="thincover"
+            query ="select id, thincover from #__el_koufoma_thincover "
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>    
+       
+        <field
+            name="series_id[]"
+            type="sql"
+            label="ΣΕΙΡΑ"
+            key_field="id"
+            value_field="series"
+            query ="select id, series from #__el_koufoma_series "
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        
+        <field
+            name="cover_type_id[]"
+            type="sql"
+            label="ΡΟΛΟ ή ΠΑΝΤΖΟΥΡΙ  - ΧΕΙΡΟΣ ή ΗΛΕΚΤΡΙΚΟ / ΔΙΑΣΤΑΣΕΙΣ"
+            key_field="id"
+            value_field="cover_type"
+            query ="select id, cover_type from #__el_koufoma_cover_type "
+            required="true"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>                
+        <field type="text" name="quantity[]" />
+        <field type="text" name="place[]" />
+        <field type="text" name="color[]" />
+        <field type="text" name="dimensions[]" />
+        <field type="text" name="cover_dimensions[]" />
+        <field type="text" name="price[]" />
+    </fields>
+</form>

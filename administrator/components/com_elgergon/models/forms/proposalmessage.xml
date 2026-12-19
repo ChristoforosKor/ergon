@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       <field type="hidden" name="proposal_id" />
+       <field 
+           name="sender_mail_id"
+           type="sql"
+           query="select id, mail from #__elg_pmsystemmail"
+           key_field="id"
+           value_field="mail"
+           label="Αποστολέας"
+       /> 
+    
+       <field
+            name="subject"
+            type="text"
+            label="Θέμα"
+            required="true"
+        />             
+        <field
+            name="body"
+            type="textarea"
+            label="Μήνυμα"
+            required="true"
+            rows="10"
+        /> 
+      
+        <field
+            name="email"
+            type="text"
+            label="E-Mail"
+            required="true"
+        /> 
+        
+         <field
+            name="attachment"
+            type="hidden"
+        /> 
+    </fields>
+</form>

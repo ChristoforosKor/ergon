@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="idPacket" type="hidden" />
+        <field name="idImplementation" type="hidden" />
+        <field name="vechile" type="text" label="COM_ELGERGON_VECHILE_PLATES_NO" required="true"  />
+        
+        <field name="idInvoiceType" type="sql" label="COM_ELGERGON_INVOICE_TYPE" 
+               required="true" query="select id as value, invoiceType as idInvoiceType from #__elg_invoicetype" >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field name="idMoveType" type="sql" label="COM_ELGERGON_MOVE_TYPE" required="true" 
+            query="select id as value, moveType as idMoveType from #__elg_ergon_movetype"
+        >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field name="kefkod" type="text" label="COM_ELGERGON_KEFALAIO_KODIKOS" required="true" size="6" />
+        
+        <field
+            name="departure"
+            id="inpDeparture"
+            label="COM_ELGERGON_VECHILE_DEPARTURE"
+            type="text"
+            readonly="readonly"
+            required="true"
+            class="validate[required]"
+        />
+     
+     </fields>
+</form>

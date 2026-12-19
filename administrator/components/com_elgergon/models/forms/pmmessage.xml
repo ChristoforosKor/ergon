@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       <field type="hidden" name="connection_id" />
+       <field
+            name="user_id"
+            type="sql"
+            label="Παραλήπτης"
+            key_field="id"
+            value_field="name"
+            query ="select u.id, u.name from #__users u   inner join #__user_usergroup_map ug on u.id = ug.user_id and u.block = 0 and ug.group_id in (17,19, 12, 14, 13) order by u.name "
+            required="true"
+            default=""
+        />
+       <field
+            name="subject"
+            type="text"
+            label="Θέμα"
+            required="true"
+        />             
+        <field
+            name="body"
+            type="textarea"
+            label="Μήνυμα"
+            required="true"
+            rows="10"
+        /> 
+     
+    </fields>
+</form>

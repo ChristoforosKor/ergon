@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+  
+    <field name="isJettingOk" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isHairPinsRemoved" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isAntiCorrosionExists" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="sideMethod" type="text" required="required" />
+    <field name="isArmodiakopiComleted" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isDrainageCompleted" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="isSupportStandrd" type="radio" required="required"  >    <option value="0">JNO</option>    <option value="1">JYES</option></field> 
+    <field name="supportType" type="text" required="required" />
+   
+  
+<field name="isOpticalVisualOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field>
+
+<field name="isSignPlacedOk" type="radio" required="required"  >
+    <option value="0">JNO</option>
+    <option value="1">JYES</option>
+</field> 
+<field name="idGarbagePlace" type="sql" query="select id as value, garbagePlace as idGarbagePlace from #__elg_ergon_garbageplace"  required="required" >
+    <option value="">COM_ELG_SELECT</option>
+</field>
+        <field
+                name="afComments"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                description="COM_ELGERGON_STATE_COMMENTS_APPLICATION_EDIT_DESC"
+                type="textarea"
+                rows="10"
+               
+            />
+    </fields>
+</form>

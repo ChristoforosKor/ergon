@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <fieldset name="measurements" >
+            <!-- field name="measurements" type="textarea" rows="10" cols="40" label="COM_ELGERGON_GUTTER_LENGTH" / -->
+            <field name="buildingHeight" type="text" label="COM_ELGERGON_BUILDING_HEIGHT" filter="FLOAT" />
+            <field name="grateMeters_" type="text" label="COM_ELGERGON_GRATE_METERS" filter="FLOAT" />
+        </fieldset>
+        <fieldset name="techdata" > 
+            <field name="opticalArea" label="COM_ELGERGON_OPTICAL_VISUAL" type="radio" default="0" >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+        <field name="needsScaffolding" type="radio" label="COM_ELGERGON_NEEDS_SCAFFOLDING" default= "0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="scaffoldingSize" type="text" label="COM_ELGERGON_REPORT_SCAFOLDING_SIZE" filter="FLOAT" />
+        <field name="needsDownloads" type="radio" label="COM_ELGERGON_GUTTER_NEEDS_DOWNLOAD_PIECES" default="0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="downloadPieces" type="text" label="COM_ELGERGON_GUTTER_DOWNLOAD_PIECES" filter="INT" />
+        <field name="downloadMeters_" type="text" label="COM_ELGERGON_GUTTER_DOWNLOAD_METERS" filter="FLOAT" />
+        <field name="needsOldRip" type="radio" label="COM_ELGERGON_GUTTER_NEEDS_OLD_RIP" default="0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+         
+        <field name="idBrace" type="sql" query="select id as value, brace as idBrace from #__elg_ergon_braces order by  ordering" label="COM_ELGERGON_GUTTER_BRACE" />
+        <field name="idBraceOther" type="text" label="COM_ELG_OTHER" />
+        <field name="areTilesGood" type="radio" label="COM_ELGERGON_GUTTER_ARE_TILES_GOOD" default="0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="idSlopeEnough" query="SELECT id as value, slopeRank as idSlopeEnough FROM #__elg_ergon_sloperank order by ordering"    type="sql" label="COM_ELGERGON_GUTTER_IS_SLOPE_ENOUGH" />
+        <field name="areDereWaters" type="radio" label="COM_ELGERGON_GUTTER_DERE_WATERS" default="0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="idDereOptions" type="sql" query="SELECT id as value, dereOption as idDereOptions FROM haedf_elg_ergon_doreoptions order by ordering" />
+        <field name="idGutterFutureProblems" type="sql" label="COM_ELGERGON_GUTTER_FUTURE_PROBLEMS" query="SELECT id as value, gutterFutureProblem as idGutterFutureProblems FROM #__elg_ergon_gutterfutureproblems order by ordering" />
+        <field name="gutterFutureProblemsOther" type="text" label="COM_ELG_OTHER" />
+        <field name="areExistingObstacles" type="radio" label="COM_ELGERGON_GUTTER_OBSTACLE" default="0" >
+           <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+        <field name="idGutterObstacle" type="sqlcheckboxes" label="COM_ELGERGON_GUTTER_FUTURE_PROBLEMS" class="multiple-check" query="SELECT id as value , gutterObstacle as idGutterObstacle FROM #__elg_ergon_projectobstacles order by ordering" />
+        <field name="gutterObstacleOther" type="text" label="COM_ELG_OTHER" />
+        <field  name="isMembraneInGutter" type="radio" label="COM_ELGERGON_GUTTER_MEMBRANE_IN_GUTTER" default="0" >
+            <option value="0">JNO</option>
+            <option value="1">JYES</option>
+        </field>
+    </fieldset>
+       
+       
+    </fields>
+</form>

@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+            <field name="id" type="hidden" />
+            <field name="idCustomer" type="hidden" />
+            
+             <field
+                name="idUserCreated"
+                type="sql"
+                label="COM_ELGERGON_CUSTOMER_USER_APPLY"
+                _description="COM_ELGERGON_CUSTOMER_EDIT_USER_APPLY_DESC"
+                key_field="id"
+                value_field="name"
+                query ="select distinct u.id, u.name from #__users  u inner join #__user_usergroup_map  m on m.user_id = u.id and (group_id = 10 or group_id = 12 or group_id = 17  or group_id = 13 ) and u.block=0 order by username"
+                tabindex="1"
+                
+            />
+            <field
+                name="idProjectType"
+                type="sql"
+                label="COM_ELGERGON_PROJECT_TYPE"
+                
+                key_field="id"
+                value_field="projectType"
+                query ="select id, projectType from #__elg_ergon_projecttypes order by ordering "
+                required="true"
+                class="validate[required]"
+            >
+                <option value="">COM_ELG_SELECT</option>              
+            </field>
+            <field
+                name="idProjectTypeNatGaz"
+                type="sql"
+                label="COM_ELGERGON_PROJECT_TYPE"
+                
+                key_field="id"
+                value_field="projectType"
+                query ="select id, projectType from #__elg_ergon_projecttypes where id = 18 order by ordering "
+                required="true"
+                class="validate[required]"
+            >
+                <option value="">COM_ELG_SELECT</option>              
+            </field>
+            
+            <field
+                name="idProjectCounty"
+                type="sql"
+                label="COM_ELGERGON_PROJECT_COUNTY"
+                description="COM_ELGERGON_COUNTY_PROJECT_EDIT_DESC"
+                key_field="id"
+                value_field="county"
+                query ="select id, county from #__elg_geo_counties order by county "
+                required="true"
+                default="71"
+                class="validate[required]"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idBank"
+                type="sql"
+                label="COM_ELGERGON_BANK"
+                description="COM_ELGERGON_BANK_APPLICATION_EDIT_DESC"
+                key_field="id"
+                value_field="bank"
+                query ="select id, bank from #__elg_banks where id > 0 order by bank "
+               
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idFinancialProgram"
+                label="COM_ELGERGON_FINANCIAL_PROGRAM"
+                description="COM_ELGERGON_FINANCIAL_PROGRAM_APPLICATION_EDIT_DESC"
+                type="sql"
+                key_field="id"
+                value_field="financialProgram"
+                query ="select id, financialProgram from #__elg_ergon_financialsprograms order by ordering "
+                onchange="fProgramChanged()"
+            />
+            
+            <field 
+                name="financial_id"
+                label="Πληροφορίες Εξοικονομώ"
+                type="SQLCheckBoxes"
+                query ="select id, financial_detail from #__elg_financial_detail where financial_id =2 and id != 2 and id != 8  and id != 10"
+                value_field = "financial_detail"
+                key_field="id"
+            />
+              <field name="financial_id_1" type="radio" default="0" label="ΕΙΝΑΙ ΠΡΩΤΗ ΚΑΤΟΙΚΙΑ" >
+                <option value="1">JYES</option>
+                <option value="0">JNO</option>
+              </field>
+              
+               <field name="financial_id_2" type="radio" default="0" label="ΣΧΕΣΗ ΜΕ ΤΗΝ ΚΑΤΟΙΚΙΑ" >
+                <option value="2">JYES</option>
+                <option value="0">JNO</option>
+              </field>
+              
+              <field name="financial_id_3" type="radio" default="0" label="ΕΧΕΙ ΣΤΗΝ ΚΑΤΟΧΗ ΤΟΥ ΚΩΔΙΚΟΙ TAXIS NET" >
+                <option value="3">JYES</option>
+                <option value="0">JNO</option>
+              </field>
+              
+               <field name="financial_id_4" type="radio" default="0" label="ΕΧΕΙ ΣΤΗΝ ΚΑΤΟΧΗ ΤΟΥ Ε1" >
+                <option value="4">JYES</option>
+                <option value="0">JNO</option>
+               </field>
+               
+               <field name="financial_id_5" type="radio" default="0" label="ΕΧΕΙ ΣΤΗΝ ΚΑΤΟΧΗ ΤΟΥ Ε9" >
+                <option value="5">JYES</option>
+                <option value="0">JNO</option>
+               </field>
+               
+               <field name="financial_id_6" type="radio" default="0" label="ΕΧΕΙ ΣΤΗΝ ΚΑΤΟΧΗ ΤΟΥ ΕΚΑΘΑΡΙΣΤΙΚΟ ΤΕΛΕΥΤΑΙΟΥ ΕΤΟΥΣ" >
+                <option value="6">JYES</option>
+                <option value="0">JNO</option>
+               </field>
+               <field name="financial_id_7" type="radio" default="0" label="ΕΧΕΙ ΣΤΗΝ ΚΑΤΟΧΗ ΤΟΥ ΕΝΦΙΑ ΤΕΛΕΥΤΑΙΟΥ ΕΤΟΥΣ" >
+                <option value="7">JYES</option>
+                <option value="0">JNO</option>
+               </field>
+               
+            
+             <field name="financial_id_8" type="radio" default="0" label="ΣΥΝΕΡΓΑΖΟΝΤΑΙ ΗΔΗ ΜΕ ΚΑΠΟΙΟΝ ΕΝΕΡΓΕΙΑΚΟ ΕΠΙΘΕΩΡΗΤΗ" >
+                <option value="8">JYES</option>
+                <option value="0">JNO</option>
+              </field>
+             
+              <field name="financial_id_9" type="radio" default="0" label="ΥΠΑΡΧΕΙ ΕΚΚΡΕΜΟΤΗΤΑ ΚΑΠΟΙΑ ΝΟΜΙΜΟΠΟΙΗΣΗ ΑΥΘΑΙΡΕΤΟΥ" >
+                <option value="9">JYES</option>
+                <option value="0">JNO</option>
+               </field>
+             
+             <field 
+                name="financial_id_10"
+                type="sql"
+                key_field="id"
+                value_field="financial_detail_property"
+                query="select id, financial_detail_property from #__elg_financial_detail_property where financial_detail_id = 10"
+                label="ΕΧΕΙ ΝΟΜΙΜΟΠΟΙΗΣΕΙ ΠΡΟΣΦΑΤΑ ΚΑΠΟΙΟ ΑΥΘΑΙΡΕΤΟ ΖΗΤΑΜΕ ΑΝ ΕΧΟΥΝ ΒΕΒΑΙΩΣΗ ΠΕΡΑΙΩΣΗΣ"
+            />
+             
+            
+             <field 
+                name="financial_id_11"
+                type="radio"
+                default="0"
+                label="ΕΧΕΙ ΞΑΝΑΒΓΑΛΕΙ ΓΙΑ ΤΗΝ ΚΑΤΟΙΚΙΑ ΤΟΥ ΠΕΑ"
+            >
+                <option value="11">JYES</option>
+                <option value="0">JNO</option>
+             </field>  
+             <field type="calendar" name="financial_property_extra_value_11" label="Ημερομηνία Έκδοσης ΠΕΑ"></field>
+             
+              <field 
+                name="financial_id_12"
+                type="radio"
+                default="0"
+                label="ΣΥΝΕΡΓΑΖΕΤΑΙ ΜΕ ΚΑΠΟΙΑ ΤΡΑΠΕΖΑ"
+            >
+                <option value="12">JYES</option>
+                <option value="0">JNO</option>
+             </field>  
+             
+             <field 
+                name="financial_id_13"
+                type="sql"
+                value_field="financial_detail_property"
+                key_field="id"
+                query="select id, financial_detail_property   from #__elg_financial_detail_property where financial_detail_id = 13"
+          
+                label="ΘΑ ΠΡΟΧΩΡΗΣΕΙ ΣΕ ΤΡΑΠΕΖΙΚΟ ΔΑΝΕΙΣΜΟ ΠΕΡΑΝ ΤΗΣ ΕΠΙΔΟΤΗΣΗΣ ή ΜΕ ΙΔΙΑ ΚΕΦΑΛΑΙΑ"
+            ></field>  
+             
+               <field 
+                name="financial_id_14"
+                type="SQLCheckboxes"
+                value_field="financial_detail_property"
+                key_field="id"
+                query="select id, financial_detail_property   from #__elg_financial_detail_property where financial_detail_id = 14"
+               
+                label="ΠΟΙΕΣ ΠΑΡΕΜΒΑΣΕΙΣ ΕΝΔΙΑΦΕΡΕΤΑΙ"
+            ></field>  
+             
+            <field 
+                name="financial_property_id"
+                type="sql"
+                key_field="id"
+                value_field="financial_detail_property"
+                query="select id, financial_detail_property from #__elg_financial_detail_property where financial_detail_id = 2"
+                label="ΣΧΕΣΗ ΜΕ ΤΗΝ ΚΑΤΟΙΚΙΑ"
+            />
+             <field 
+                name="financial_detail_property_other"
+                type="text"
+                label="ΑΛΛΟ "
+            />
+            
+            <field
+                name="idEnergyInspector"
+                label="COM_ELGERGON_ENERGYINSPECTOR"
+                description="COM_ELGERGON_ENERGYINSPECTOR_APPLICATION_EDIT_DESC"
+                type="sql"
+                key_field="id"
+                value_field="inspectorName"
+                query ="select id, inspectorName from #__elg_energy_inspectors  order by inspectorName "
+              
+            >
+                <option value="0">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idCustomerInterest"
+                label="COM_ELGERGON_CUSTOMERINTEREST"
+                class="validate[required]"
+                type="sql"
+                key_field="id"
+                value_field="customerInterest"
+                query ="select id, customerInterest from #__elg_ergon_customerinterests order by ordering "
+                required="true"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+           
+             <field
+                name="idBankContact"
+                label="COM_ELGERGON_BANK_CONTACT"
+                type="sql"
+                query="select id as value, externalPartner as idBankContact from #__elg_ergon_externalpartners where idPartnerType = 1 order by externalPartner"
+                
+            >
+                 <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idProjectMechanic"
+                label="COM_ELGERGON_PROJECTMECHANIC_APPLICATION"
+                type="sql"
+                query="select id as value, externalPartner as idProjectMechanic from #__elg_ergon_externalpartners where idPartnerType = 2 order by externalPartner"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idProjectBuilder"
+                label="COM_ELGERGON_PROJECT_BUILDER_APPLICATION"
+                type="sql"
+                query="select id as value, externalPartner as idProjectBuilder from #__elg_ergon_externalpartners where idPartnerType = 3 order by externalPartner"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idProjectPlateMan"
+                label="COM_ELGERGON_PROJECT_PLATEMAN_APPLICATION"
+                type="sql"
+                query="select id as value, externalPartner as idProjectPlateMan from #__elg_ergon_externalpartners where idPartnerType = 5 order by externalPartner"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idProjectTileRoofMan"
+                label="COM_ELGERGON_PROJECT_TILE_ROOF_MAN_APPLICATION"
+                type="sql"
+                query="select id as value, externalPartner as idProjectTileRoofMan from #__elg_ergon_externalpartners where idPartnerType = 4 order by externalPartner"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            
+            
+            <field
+                name="projectAddress"
+                label="COM_ELGERGON_PROJECT_ADDRESS"
+                _description="COM_ELGERGON_ADDRESS_PROJECT_EDIT_DESC"
+                type="text"
+                required="true"
+                class="validate[required]"
+            />
+            <field
+                name="idProjectMechanic"
+                label="COM_ELGERGON_PROJECTMECHANIC_APPLICATION"
+                type="sql"
+                query="select id as value, externalPartner as idProjectMechanic from #__elg_ergon_externalpartners where idPartnerType = 2 order by externalPartner"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>
+            <field
+                name="idSalesMan"
+              
+                label="COM_ELG_ERGON_USER_RESPONSIBLE"
+                type="sql"
+                query="select u.id as value, u.name as idSalesMan from haedf_users u inner join #__user_usergroup_map ug on u.id = ug.user_id and ( ug.group_id =17 or ug.group_id =12 ) and u.block=0"
+            >
+                <option value="">COM_ELG_SELECT</option>
+            </field>  
+	</fields>
+</form>

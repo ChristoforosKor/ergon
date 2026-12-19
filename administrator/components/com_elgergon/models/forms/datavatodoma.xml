@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+         <fieldset name="measurements" >
+            <field name="measurementsHypsometriesInside" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES_INSIDE" rows="10" cols="20" class="right" required="true" readonly="true" />
+            <field name="eqmeasurementsHypsometriesInside" type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES_INSIDE" rows="10" cols="40" class="right" required="true"  />
+            <field name="measurementAreaInside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS_INSIDE"  rows="10" cols="20"  class="right"  required="true"  readonly="true"/>
+            <field name="eqmeasurementAreaInside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS_INSIDE"  rows="10" cols="40"  class="right"  required="true" />
+            <field name="measurementsHypsometriesOutside"  type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES"  rows="10" cols="20"  class="right"  required="true"  readonly="true"/>
+            <field name="eqmeasurementsHypsometriesOutside"  type="textarea" label="COM_ELG_ERGON_HYSPOMETRIES"  rows="10" cols="40"  class="right"  required="true" />
+            <field name="measurementAreaOutside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS"   rows="10" cols="20"  class="right"  required="true"  readonly="true"/>
+            <field name="eqmeasurementAreaOutside"  type="textarea" label="COM_ELGERGON_SQUARE_METERS"   rows="10" cols="40"  class="right"  required="true"  />
+            <field name="measurementPerimetricInside"  type="textarea" label="COM_ELGERGON_PERIMTRIC_INSIDE"   rows="10" cols="20" class="right"  required="true"  readonly="true"/>
+            <field name="eqmeasurementPerimetricInside"  type="textarea" label="COM_ELGERGON_PERIMTRIC_INSIDE"   rows="10" cols="40" class="right"  required="true"  />
+            <field name="measurementPerimetricOutside"  type="textarea" label="COM_ELGERGON_PERIMTRIC"   rows="10" cols="20"  class="right"  required="true"  readonly="true"/>
+            <field name="eqmeasurementPerimetricOutside"  type="textarea" label="COM_ELGERGON_PERIMTRIC"   rows="10" cols="40"  class="right"  required="true"  />
+            <field
+                   name="antiVibrationMebrane"
+                   label="COM_ELGERGON_FLOOR_ELEVATION_ANTI_VIBRA_MEMBRANE"
+                   type="text"
+                   filter="float"
+            />
+        </fieldset>
+         <fieldset name="techdata" >
+        
+          <field name="opticalArea" type="radio"
+                label="COM_ELGERGON_OPTICAL_VISUAL" default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field
+                name="opticalHydraulic"
+                type="radio"
+                label="COM_ELGERGON_OPTICAL_HYDRAULIC"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+             <field
+                name="pipeDig"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_PIPE_DIG"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field
+                name="isBalconySlopeEnough"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_BALCONY_SLOPE"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+<!--            <field
+                name="isMarbleForEnoughSlope"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_BALCONY_SLOPE"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>-->
+<!--            <field
+                name="isMarbleForEnoughSlopeComment"
+                type="textarea"
+                rows="10"
+                cols="80"
+            />-->
+             <field
+                name="isTileClean"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_TILE_CLEAN"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            <field
+                name="isCurrentWater"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_CURRENT_WATER"
+                default="0"
+            >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+            </field>
+             <field
+                name="waterSupplyNo"
+                type="list"
+                label="COM_ELGERGON_WATER_SUPPLY_NO"
+            >
+                    <option value="1">1</option>
+                    <option value="1">2</option>
+                    <option value="3">3</option>
+            </field>
+            <field
+                name="canNeighbourWater"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_NEIGHBOUR_WATER"
+            >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+            </field>
+             <field
+                name="neighbourWater"
+                type="text"
+				label="COM_ELGERGON_NEIGHBOR_NAME"
+                
+            />
+            <field
+                name="isCurrent"
+                type="radio"
+                label="COM_ELGERGON_IS_CURRENT"
+                default="0"
+            >
+                    <option value="0">JNO</option>
+                    <option value="1">JYES</option>
+            </field>
+            
+            
+            
+           
+           
+            <field
+                name="canPressWashed"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_CAN_PRESS_WASH"
+                default="0"
+            >
+                 <option value="0">JNO</option>
+                 <option value="1">JYES</option>
+            </field>
+          
+             <field
+                name="canTow"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_CAN_TOW"
+                default="0"
+            >
+                 <option value="0">JNO</option>
+                 <option value="1">JYES</option>
+            </field>
+           
+            <field
+                name="needLicenseCloseRoad"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_NEED_LICENSE"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            <field
+                name="isInformCoverMarble"
+                type="radio"
+                label="COM_ELGERGON_FLOOR_ELEVATION_INFORM_MARBLE"
+                default="0"
+            >
+                <option value="0">JNO</option>
+                <option value="1">JYES</option>
+            </field>
+            
+            
+         </fieldset>
+        
+        
+    </fields>
+</form>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="idProposal" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+            <field
+                name="sheet"
+                type="File"
+                label="COM_ELGERGON_PROPOSAL_SHEET"
+               
+            />
+           <field
+                name="comments"
+                type="textarea"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                rows="10"
+                cols="80"
+            />
+  	</fields>
+</form>

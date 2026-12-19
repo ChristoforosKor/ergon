@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        
+        <field name="id" type="hidden" />
+        <field name="idProject" type="hidden" />
+        <field name="idProjectState" type="hidden" />
+        <field
+            name="protocolFile"
+            type="File"
+            label="COM_ELGERGON_FILE"
+        />
+            
+            <field
+                name="protocolTitle"
+                type="text"
+                label="COM_ELGERGON_FILE_TITLE"
+                required="true"
+            />
+            
+            <field
+                name="comments"
+                type="textarea"
+                label="COM_ELGERGON_STATE_COMMENTS"
+                rows="10"
+                cols="80"
+            />
+	</fields>
+</form>

@@ -1,0 +1,39 @@
+<!--
+
+ 
+  * Project material e template.
+  * @package e-logism.joomla.ergon.site
+  * @subpackage layouts
+  * @author Christoforos J. Korifidis.
+  * 
+  
+-->
+<div>
+    <form method="post" action="?option=com_elgergon&controller=exportinstallments&view=exportinstallments&format=odt&idset=[s.idSet]">
+        <legend>Χειρόγραφα στοιχεία εκτύπωσης</legend>
+        <label for="fullTextCost">Αξία Ολογράφως</label><input type="text" name="fullTextCost" id="fullTextCost"><br />
+        <button class="btn btn-default">Εκτύπωση Γραμματίων</button>        
+    </form>
+</div>
+    <table class="table table-condensed table-striped table-bordered">
+        <thead>
+            <tr>
+                <th colspan="4">ΓΡΑΜΜΑΤΕΙΟ [s.idSet] Ημ/νια:[s.sDate;frm=dd/mm/yyyy] Σύνολο: [s.totalSet]</th>
+                
+            </tr>
+            <tr>
+                <th class="right">Α/Α</th>
+                <th class="right">Ποσό</th>
+                <th>Λήξη</th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td class="right">[si.#;block=tr]
+                <td class="right">[si.total;]</td>
+                <td>[si.expireDate;frm=dd/mm/yyyy;]</td>
+                <td><a class="btn btn-danger" href="index.php?option=com_elgergon&Itemid=[si.Itemid]&controller=paymentsettlementeditsave&idStatus=1&id=[si.id]&idJobDeal=[si.idDeal]&[si.token]=1">[si.action1;magnet=a]</a><a class="btn btn-primary" href="index.php?option=com_elgergon&Itemid=[si.Itemid]&controller=paymentsettlementeditsave&idStatus=0&id=[si.id]&idJobDeal=[si.idDeal]&[si.token]=1">[si.action0;magnet=a]</a></td>
+            </tr>
+        </tbody>
+    </table>

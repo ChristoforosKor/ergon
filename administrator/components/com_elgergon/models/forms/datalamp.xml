@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+        <field name="id" type="hidden" />
+        <field name="idProjectState" type="hidden" />      
+        <field name="wattCost" type="text" label="Κόστος kWh" required="true" class="validate[required][custom[number]]" />   
+        <field name="idPowerCompany" type="sql" query="select id as value, powerCompany as idPowerCompany from #__elg_ergon_power_company order by powerCompany" 
+               label="Πάροχος Ηλεκτρικού Ρεύματος" required="true" class="validate[required][custom[number]]" >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field name="idPowerType" type="sql" query="select id as value, powerType as idPowerType from #__elg_ergon_power_type order by powerType" 
+               label="Τιμολόγιο Ηλεκτρικού Ρεύματος" required="true" class="validate[required][custom[number]]" >
+            <option value="">COM_ELG_SELECT</option>
+        </field>
+        <field name="idMerchantType" type="sql" query="select id as value, merchantType as idMerchantType from #__elg_ergon_power_merchant_type order by merchantType" 
+               label="Τύπος Καταστήματος"  class="validate[required][custom[number]]" >
+            <option value="">COM_ELG_SELECT</option>
+        </field>     
+    </fields>
+</form>

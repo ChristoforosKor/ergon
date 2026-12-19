@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<form>
+    <fields>
+       <field
+            name="idProjectType"
+            type="sql"
+            label="COM_ELGERGON_PROJECT_TYPE"
+            key_field="id"
+            value_field="projectType"
+            query ="select id, projectType from #__elg_ergon_projecttypes order by ordering "
+            
+        >
+                <option value="">COM_ELG_SELECT</option>              
+        </field>
+       <field
+            name="dateFrom"
+            type="calendar"
+            label="COM_ELGERGON_DATE_FROM"
+            format="%d/%m/%Y"
+            required="true"
+        />             
+        <field
+            name="dateTo"
+            type="calendar"
+            label="COM_ELGERGON_DATE_ΤΟ"
+            format="%d/%m/%Y"
+            required="true"
+        /> 
+       
+    </fields>
+</form>

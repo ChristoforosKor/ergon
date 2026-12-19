@@ -1,0 +1,45 @@
+<table class="table table-bordered" >
+                            
+    <thead>
+     
+        <th>[l.partner]</th>
+        <th class="right">[l.project]</th>
+        <th class="right">[l.days]</th>
+        <th class="right">[l.overdue]</th>
+    </thead>
+
+    <tbody>
+        <tr>
+           
+            <td>
+                [b1.externalPartner;block=tr]
+            </td>
+            <td class="right">
+                [b1.idProject]
+            </td>
+            <td class="right">
+                <input type="hidden" class="right" name="idPersonnel[]" value="[b1.idPersonnel]" />
+                <input type="text" class="right" name="payday[]" value="[b1.payday]" class="validate required" />
+            </td>
+            <td class="right">
+                <input type="text" class="right" name="overdue[]" value="[b1.overdue]" class="validate required" />
+            </td>
+        </tr>
+        <tr>
+           
+            <td>
+                [b2.externalPartner;block=tr]
+            </td>
+            <td class="right">
+                [b2.idProject]
+            </td>
+            <td class="right">
+                [b2.payday]
+            </td>
+            <td class="right">
+                [b2.overdue]
+            </td>
+        </tr>
+       
+    </tbody>
+</table>
