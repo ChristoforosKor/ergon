@@ -98,6 +98,7 @@ $doc->addStyleSheet("media/com_elgergon/css/site.filters.css");
                     $partners[$lPartner]['payday'] = array();
                     $partners[$lPartner]['insurance'] = array();
                     $partners[$lPartner]['overdue'] = array();
+                    $partners[$lPartner]['idPartner'] = $item->idPartner;
                 endif;
                 $partners[$lPartner]['day'][] = $item->implementationDate;
                 $partners[$lPartner]['idProject'][] = $item->idProject;
@@ -112,6 +113,10 @@ $doc->addStyleSheet("media/com_elgergon/css/site.filters.css");
             $week = $this->week;
             $weekDays = array( JText::_('SATURDAY'),  JText::_('SUNDAY'), JText::_('MONDAY'), JText::_('TUESDAY'), JText::_('WEDNESDAY'), JText::_('THURSDAY'), JText::_('FRIDAY'));
             $dayOverHourSum= array(0, 0, 0, 0, 0, 0, 0, 0);
+            // Delete button per employee/day: only for groups 12, 13 (re-checked in controller personnelsalarydaydelete).
+            $canDeleteSalaries = DataUtils::canDeletePersonnelSalaries();
+            $salaryDeleteAction = $this->commonUrl . '&controller=personnelsalarydaydelete';
+            $salaryImpYear = (int) $this->state->get('implementationYear');
     ?>
   <table class="table table-bordered table-condensed salaries" style="font-size:smaller">
     <caption>ΠΡΟΓΡΑΜΜΑ ΕΡΓΑΖΟΜΕΝΩΝ</caption>
@@ -171,7 +176,20 @@ $doc->addStyleSheet("media/com_elgergon/css/site.filters.css");
                 <?php endforeach;
                 unset( $dayProject );
                 ?>
-               
+                <?php if ( $canDeleteSalaries ) :
+                    $confirmText = JText::sprintf('COM_ELGERGON_SALARY_DAY_DELETE_CONFIRM', $key, CommonUtils::getDateFormated($week[$i], 'd/m/Y'));
+                ?>
+                <form method="post" action="<?php echo $salaryDeleteAction; ?>" class="no-print" style="margin:0"
+                      onsubmit="return confirm(<?php echo htmlspecialchars(json_encode($confirmText), ENT_QUOTES, 'UTF-8'); ?>);">
+                    <input type="hidden" name="idPartner" value="<?php echo (int) $partners[$key]['idPartner']; ?>" />
+                    <input type="hidden" name="salaryDate" value="<?php echo htmlspecialchars($week[$i], ENT_QUOTES, 'UTF-8'); ?>" />
+                    <input type="hidden" name="weekstart" value="<?php echo htmlspecialchars($week[0], ENT_QUOTES, 'UTF-8'); ?>" />
+                    <input type="hidden" name="impyear" value="<?php echo $salaryImpYear; ?>" />
+                    <?php echo JHtml::_('form.token'); ?>
+                    <button type="submit" class="btn btn-mini btn-danger" title="<?php echo htmlspecialchars(JText::_('COM_ELGERGON_SALARY_DAY_DELETE'), ENT_QUOTES, 'UTF-8'); ?>"><i class="icon-trash"></i></button>
+                </form>
+                <?php endif; ?>
+
                 </td>
                 <td style="text-align:right; border-bottom: 1px solid black;color: green"><?php echo  $partners[$key]['sumOverHour'][$key2]; $sH += $partners[$key]['sumOverHour'][$key2]; ?></td>
                 <?php else: ?>

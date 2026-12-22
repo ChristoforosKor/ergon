@@ -30,14 +30,14 @@ class ElgergonModelSalaryTable extends JModelDatabase {
         $db = $this->getDb();
         $query = $db->getQuery(true);
         $db->setQuery($query);
-        $query->select('ep.externalPartner, group_concat(ps.idProject) as idProject, date(im.implementationDate) as implementationDate,  sum(dayFraction) as sumDayFraction
+        $query->select('ep.id as idPartner, ep.externalPartner, group_concat(ps.idProject) as idProject, date(im.implementationDate) as implementationDate,  sum(dayFraction) as sumDayFraction
             , sum(dayCost) as sumDayCost, sum(overHour) as sumOverHour, sum(overCost) as sumOverCost, sum(amount) as sumAmount
             , ifNull(ep.payday,0) as payday, ifNull(ep.insurance, 0) as insurance, ep.overdue')
         ->from('#__elg_ergon_personnel_salaries ps')
         ->innerJoin('#__elg_ergon_projectstates_implementation im on im.id = ps.idImplementation')
         ->innerJoin('#__elg_ergon_externalpartners ep on ep.id = ps.idExternalPartner')
         ->where('implementationDate between ' . $db->quote($weekStart->format('Y-m-d 00:00:00')) . ' and  ' . $db->quote($weekEnd->format('Y-m-d 23:59:59')))
-        ->group('ep.externalPartner, date(implementationDate), payday, insurance, ep.overdue');
+        ->group('ep.id, ep.externalPartner, date(implementationDate), payday, insurance, ep.overdue');
     //    echo $query -> dump();
         $data->salaries = $db->loadObjectList();
         $week = array();

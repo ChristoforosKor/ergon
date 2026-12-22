@@ -123,7 +123,21 @@ class DataUtils {
             return false;
         endif;
     }
-    
+
+    /**
+     * Checks if the user may delete personnel daily wages (and their implementation assignment).
+     * Allowed groups: 12 (supervisor), 13 (manager).
+     * @param JUser $user The joomla user object
+     * @return boolean Wether the user can delete personnel salaries.
+     */
+    public static function canDeletePersonnelSalaries($user = null)
+    {
+        if ($user === null):
+            $user = JFactory::getUser();
+        endif;
+        return count( array_intersect($user -> getAuthorisedGroups(), [12, 13] ) ) > 0;
+    }
+
     public static function getJobDealIdsByProposalId($db, $idProposal)
     {
         return $db ->setQuery("select psp.discount, pps.idProject, psj.id as idProjectsStates, psj.stateDate, psj.stateComments, jd.id as idDeal, p.idSalesMan  "
@@ -839,21 +853,6 @@ class DataUtils {
         $o->stateComments = 0;
         $o->cost = 0;
         $o->costvat = 0;
-        return $o;
-    }
-    
-    public static function getNullPersonnelSalary()
-    {
-        $o = new stdClass();
-        $o->id = 0;
-        $o->paymentDate = '';
-        $o->externalPartner = '';
-        $o->idProject = 0;
-        $o->projectType = '';
-        $o->dayCost = 0;
-        $o->overPay = 0;
-        $o->amount =0;
-       
         return $o;
     }
     

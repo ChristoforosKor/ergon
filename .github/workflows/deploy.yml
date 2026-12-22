@@ -1,0 +1,17 @@
+name: Deploy
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: deploy
+
+jobs:
+  deploy:
+    runs-on: [self-hosted, ergon]
+    steps:
+      - uses: actions/checkout@v6
+      - run: rsync -rlt  --exclude='.git' --exclude='.github' --exclude='.env' --exclude='uploads/' ./ /var/www/myapp/
