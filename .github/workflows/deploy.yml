@@ -14,4 +14,4 @@ jobs:
     runs-on: [self-hosted, ergon]
     steps:
       - uses: actions/checkout@v6
-      - run: rsync -rlt  --exclude='.git' --exclude='.github' --exclude='.env' --exclude='uploads/' ./ /var/www/myapp/
+      - run: rsync -rlt  --exclude='.git' --exclude='.github' --exclude='.env' --exclude='uploads/' ./ /var/www/e-logism.gr/web/krimatoglou/
